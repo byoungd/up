@@ -5,7 +5,35 @@
   <id>https://byoungd.github.io/up/feeds/updates.xml</id>
   <link href="https://byoungd.github.io/up/feeds/updates.xml" rel="self" />
   <link href="https://byoungd.github.io/up/" />
-  <updated>2026-11-23T00:00:00+08:00</updated>
+  <updated>2026-12-13T00:00:00+08:00</updated>
+  <entry>
+    <title xml:lang="zh-CN">下载中心｜人生进阶指南</title>
+    <id>https://byoungd.github.io/up/book-downloads</id>
+    <link href="https://byoungd.github.io/up/book-downloads" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Download Center | Life Level-up Guide</title>
+    <id>https://byoungd.github.io/up/en/book-downloads</id>
+    <link href="https://byoungd.github.io/up/en/book-downloads" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Prologue: Do Not Rush to Change Your Life</title>
+    <id>https://byoungd.github.io/up/en/threads/part-0/prologue</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-0/prologue" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">序章：先不要急着改变人生</title>
+    <id>https://byoungd.github.io/up/threads/part-0/prologue</id>
+    <link href="https://byoungd.github.io/up/threads/part-0/prologue" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">从一次真实的坠落写起：公司倒闭、身体失控、关系受损之后，一个普通人怎样先把自己接住，再重新学习英语、使用 AI、做出作品，并让改变接受时间的检验。</summary>
+  </entry>
   <entry>
     <title xml:lang="zh-CN">人生进阶指南｜一个普通人的失败、恢复与重新学习</title>
     <id>https://byoungd.github.io/up/</id>
@@ -14,25 +42,11 @@
     <summary xml:lang="zh-CN">《人生进阶指南》中英双语开放书稿：以低谷与恢复为主线，从英语、AI 与真实项目出发，用可复测的行动把改变交给时间。</summary>
   </entry>
   <entry>
-    <title xml:lang="zh-CN">下载中心｜人生进阶指南</title>
-    <id>https://byoungd.github.io/up/book-downloads</id>
-    <link href="https://byoungd.github.io/up/book-downloads" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。</summary>
-  </entry>
-  <entry>
     <title xml:lang="en-US">Still Here: A Field Guide to Beginning Again</title>
     <id>https://byoungd.github.io/up/en/</id>
     <link href="https://byoungd.github.io/up/en/" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="en-US">A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">Download Center | Life Level-up Guide</title>
-    <id>https://byoungd.github.io/up/en/book-downloads</id>
-    <link href="https://byoungd.github.io/up/en/book-downloads" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Bibliography</title>
@@ -68,13 +82,6 @@
     <link href="https://byoungd.github.io/up/en/threads/part-0/for-whom" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="en-US">An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">Prologue: Do Not Rush to Change Your Life</title>
-    <id>https://byoungd.github.io/up/en/threads/part-0/prologue</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-0/prologue" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">How to Read This Book</title>
@@ -194,13 +201,6 @@
     <link href="https://byoungd.github.io/up/threads/part-0/for-whom" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">诚实地说明《人生进阶指南》面向的读者、不面向的读者，以及两封写给年轻人和正在低谷中的人的信，帮助读者决定是否继续。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">序章：先不要急着改变人生</title>
-    <id>https://byoungd.github.io/up/threads/part-0/prologue</id>
-    <link href="https://byoungd.github.io/up/threads/part-0/prologue" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">从一次真实的坠落写起：公司倒闭、身体失控、关系受损之后，一个普通人怎样先把自己接住，再重新学习英语、使用 AI、做出作品，并让改变接受时间的检验。</summary>
   </entry>
   <entry>
     <title xml:lang="zh-CN">如何读这本书</title>

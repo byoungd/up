@@ -39,6 +39,13 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-13 Reader opening polish
+
+#### Changed
+
+- Refined the Chinese and English prologues to offer a clearer first reading path, hand off full navigation to the reader guide and reading map, and keep the opening focused on one next step.
+- Rebuilt both EPUB editions and refreshed the publication downloads after the manuscript update.
+
 ### 2026-12-13 CI and repository profile
 
 #### Changed
