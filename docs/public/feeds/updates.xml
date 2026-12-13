@@ -21,11 +21,25 @@
     <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
   </entry>
   <entry>
+    <title xml:lang="en-US">Who This Book Is For — and Not For</title>
+    <id>https://byoungd.github.io/up/en/threads/part-0/for-whom</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-0/for-whom" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.</summary>
+  </entry>
+  <entry>
     <title xml:lang="en-US">Prologue: Do Not Rush to Change Your Life</title>
     <id>https://byoungd.github.io/up/en/threads/part-0/prologue</id>
     <link href="https://byoungd.github.io/up/en/threads/part-0/prologue" />
     <updated>2026-12-13T00:00:00+08:00</updated>
     <summary xml:lang="en-US">Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">这本书适合谁，不适合谁</title>
+    <id>https://byoungd.github.io/up/threads/part-0/for-whom</id>
+    <link href="https://byoungd.github.io/up/threads/part-0/for-whom" />
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">诚实地说明《人生进阶指南》面向的读者、不面向的读者，以及两封写给年轻人和正在低谷中的人的信，帮助读者决定是否继续。</summary>
   </entry>
   <entry>
     <title xml:lang="zh-CN">序章：先不要急着改变人生</title>
@@ -75,13 +89,6 @@
     <link href="https://byoungd.github.io/up/en/threads/part-0/copyright" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="en-US">The edition, titles, byline, licence, non-medical boundary, source rules, and citation format for Still Here, and a plain statement that no publisher or ISBN is attached.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">Who This Book Is For — and Not For</title>
-    <id>https://byoungd.github.io/up/en/threads/part-0/for-whom</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-0/for-whom" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">How to Read This Book</title>
@@ -194,13 +201,6 @@
     <link href="https://byoungd.github.io/up/threads/part-0/copyright" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">说明《人生进阶指南》的版本、书名、作者署名、许可证、非医疗建议、来源规则与引用方式，并说明本书没有出版机构与 ISBN。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">这本书适合谁，不适合谁</title>
-    <id>https://byoungd.github.io/up/threads/part-0/for-whom</id>
-    <link href="https://byoungd.github.io/up/threads/part-0/for-whom" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">诚实地说明《人生进阶指南》面向的读者、不面向的读者，以及两封写给年轻人和正在低谷中的人的信，帮助读者决定是否继续。</summary>
   </entry>
   <entry>
     <title xml:lang="zh-CN">如何读这本书</title>
