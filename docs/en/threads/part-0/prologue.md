@@ -1,7 +1,7 @@
 ---
 title: "Prologue: Do Not Rush to Change Your Life"
 description: Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.
-updated: 2026-11-23
+updated: 2026-12-13
 ---
 
 # Prologue: Do Not Rush to Change Your Life
@@ -39,13 +39,17 @@ This is not a book that promises to make you impressive. It offers four things, 
 3. **A way to work with AI** — a tool that grows judgment instead of replacing thought, without outsourcing sources, privacy, or responsibility;
 4. **A 90-day action plan and a set of real records** — a chance for what you read to become work, feedback, and a new rhythm, and for personal experience to answer to evidence.
 
-## How to Read This Book
+## Start Where You Are
 
-You do not have to read every page in order. If you are in a low season, start with [My Story](../part-2/my-story.md) and [Recovery](../part-2/recovery.md); today's goal may be only to get through the day safely. If you are steadier and want to begin learning again, enter through [Part II: Learning Again, Opening Input](../part-1/open-input.md). If you have many resources but no artifact, read [Learning Anything with AI](../part-3/1-ai-learning.md) and the [90-Day Action Plan](../part-5/90-day-plan.md).
+You do not have to read every page in order. Begin where your life needs it most right now:
 
-The full reading route, the doorways by problem, and the traces each chapter can leave are in [How to Read This Book](reader-guide.md) and the appendix [Reading Map](../../reference/reading-map.md). This page only brings you to the entrance.
+- If you are in a low season, start with [My Story](../part-2/my-story.md) and [Recovery](../part-2/recovery.md). For today, getting through the day safely may be enough.
+- If you have steadied yourself and want to begin learning again, enter through [Part II: Learning Again, Opening Input](../part-1/open-input.md).
+- If you have many resources but no artifact, read [Learning Anything with AI](../part-3/1-ai-learning.md) and the [90-Day Action Plan](../part-5/90-day-plan.md).
 
-Treat each chapter as a workbench, not an exam. Take one thing from it: a sentence, an exercise, a habit to stop, or a thought worth returning to. Knowledge that leaves no mark on life is still only a signpost.
+If you are unsure where to begin, read [How to Read This Book](reader-guide.md) to choose between reading in sequence and reading by need. To find chapters for a specific problem, turn to the appendix [Reading Map](../../reference/reading-map.md).
+
+Pause where a passage speaks to the life you are living now, and carry one small thing from the page into today. A signpost is useful when it helps you find the next step.
 
 ## To the Person Opening This Page
 
