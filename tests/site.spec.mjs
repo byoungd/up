@@ -1510,7 +1510,7 @@ test("home pages link to the reader guide", async ({ page }) => {
   await expect(page.locator('main a[href$="/reference/reading-map"], main a[href="./reference/reading-map"]').first()).toBeVisible();
 });
 
-test("home pages expose three problem-based entry paths", async ({ page }) => {
+test("home pages offer a story, a worked tool example, and a problem map", async ({ page }) => {
   for (const [width, route, language] of [
     [375, "./", "zh"],
     [1280, "./", "zh"],
@@ -1522,13 +1522,13 @@ test("home pages expose three problem-based entry paths", async ({ page }) => {
     const quickStart = page.locator(".quick-start");
     const heading = language === "zh" ? "先选一个入口，不必把整本书搬进今天" : "Choose one entrance; do not move the whole book into today";
     const skillsName = language === "zh" ? "先读序章：从一次坠落写起" : "Read the prologue: it begins with a fall";
-    const aiName = language === "zh" ? "先读我的故事" : "Read my story";
+    const toolkitName = language === "zh" ? "跟着案例走一遍工具箱" : "Follow a worked toolkit example";
     const rhythmName = language === "zh" ? "按眼前的问题进入" : "Enter by the problem in front of you";
     await expect(quickStart.getByRole("heading", { level: 2, name: heading })).toBeVisible();
     await expect(quickStart.locator(".quick-start-action")).toHaveCount(3);
     const destinations = [
       [skillsName, "./threads/part-0/prologue"],
-      [aiName, "./threads/part-2/my-story"],
+      [toolkitName, "./templates/toolkit-walkthrough"],
       [rhythmName, "./reference/reading-map"],
     ];
     for (const [name, href] of destinations) {

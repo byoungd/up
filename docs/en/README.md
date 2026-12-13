@@ -43,7 +43,7 @@ There is no curve that only rises. There is failure, insomnia, going home, docto
   </div>
   <div class="quick-start-actions">
     <a class="quick-start-action" href="./threads/part-0/prologue"><strong>Read the prologue: it begins with a fall</strong><span>A hot-pot restaurant in 2022, a frozen bank card, and the room back home that became the real starting point.</span></a>
-    <a class="quick-start-action" href="./threads/part-2/my-story"><strong>Read my story</strong><span>A failed company, a body out of control, strained relationships, and how starting again actually looked.</span></a>
+    <a class="quick-start-action" href="./templates/toolkit-walkthrough"><strong>Follow a worked toolkit example</strong><span>Follow a synthetic Python-learning case through state notes, AI collaboration, saved evidence, and a seven-day retest.</span></a>
     <a class="quick-start-action" href="./reference/reading-map"><strong>Enter by the problem in front of you</strong><span>Seven doorways: restarting, one English skill, an overseas job, resources without artifacts, records without change, helping a learner, low capacity.</span></a>
   </div>
   <p class="quick-start-cycle">Want a full cycle? Start with the <a href="./templates/90-day-cycle">90-Day Cycle Map</a> and bring one practice into real work and life.</p>
