@@ -10,10 +10,10 @@ This list combines dated project changes from the changelog with the latest revi
 
 ## Latest 20 updates
 
+- **2026-12-13** · [Still Here: A Field Guide to Beginning Again](./) — A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.
 - **2026-12-13** · [Download Center | Life Level-up Guide](./book-downloads) — Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.
 - **2026-12-13** · [Who This Book Is For — and Not For](./threads/part-0/for-whom) — An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.
 - **2026-12-13** · [Prologue: Do Not Rush to Change Your Life](./threads/part-0/prologue) — Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.
-- **2026-11-23** · [Still Here: A Field Guide to Beginning Again](./) — A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.
 - **2026-11-23** · [Bibliography](./reference/bibliography) — The studies, official guidance, and specifications actually cited in Still Here, grouped by subject and mapped to the chapter that uses each source.
 - **2026-11-23** · [Reading Map: Enter by Problem](./reference/reading-map) — Seven doorways into Still Here, a table for choosing one English skill, one complete reading arc, and the four traces worth leaving from every chapter.
 - **2026-11-23** · [Sources, Citation, and Verification](./reference/sources-and-citation) — How Still Here separates research findings, personal experience, and untested hypotheses, how AI material is rechecked, and how to cite the book correctly.

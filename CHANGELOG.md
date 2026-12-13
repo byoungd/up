@@ -39,6 +39,12 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-13 Homepage promise polish
+
+#### Changed
+
+- Rewrote the Chinese and English homepage opening around the story's recovery-to-action path and made the book's health and practice boundaries easier to find.
+
 ### 2026-12-13 Reader opening polish
 
 #### Changed

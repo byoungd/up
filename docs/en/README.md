@@ -1,7 +1,7 @@
 ---
 title: "Still Here: A Field Guide to Beginning Again"
 description: A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.
-updated: 2026-11-23
+updated: 2026-12-13
 ---
 
 # Still Here
@@ -14,13 +14,13 @@ updated: 2026-11-23
 
 <img src="/assets/cover-portrait-en.png" alt="Still Here: A Field Guide to Beginning Again cover" width="360" height="576" />
 
-This is not a book about winning. It is one ordinary person's account of how to stop falling after a company collapses, a body breaks, and relationships strain — and then how to begin learning again through English, AI, real work, and ninety days that answer to evidence.
+Still Here begins with a real fall and follows one ordinary person through the slow work of beginning again. After his company closes, his health falters, and relationships strain, he first learns to steady himself. Then he returns to learning English, uses AI with judgment, and turns what he learns into work he can deliver. Ninety days and the time that follows show what has changed.
 
 There is no curve that only rises. There is failure, insomnia, going home, doctors, and apologies; there are also pages read again, sentences written, and small things delivered. Progress, most of the time, means sweeping the floor, saying what needs to be said, and finishing the next step that can honestly be finished today.
 
-**What this book is:** a bilingual manuscript centred on recovery, a testable learning method, a set of copyable worksheets, and a path that starts at five minutes, retests by chapter, and looks back after ninety days.
+**Inside the book:** a bilingual field guide centred on recovery, a learning method you can retest, usable worksheets, and a practice path that starts in five minutes, checks progress by chapter, and looks back after ninety days.
 
-**What it is not:** a success formula, medical or therapeutic advice, or a course that requires you to check in.
+**Reading boundaries:** the personal account sits alongside practical learning methods and exercises. For mental or physical health concerns, seek qualified support. Adapt the exercises to your time and capacity.
 
 <div class="book-meta" aria-label="Book information">
   <span>First edition 1.1.0 · continuously updated</span>
