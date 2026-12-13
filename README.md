@@ -37,7 +37,7 @@
   </div>
   <div class="quick-start-actions">
     <a class="quick-start-action" href="./docs/threads/part-0/prologue.md"><strong>先读序章：从一次坠落写起</strong><span>2022 年的火锅店、冻住的银行卡和回老家之后的那间房，是这本书真正的起点。</span></a>
-    <a class="quick-start-action" href="./docs/threads/part-2/my-story.md"><strong>先读我的故事</strong><span>公司倒闭、身体失控、关系受损，以及回家之后如何重新开始。</span></a>
+    <a class="quick-start-action" href="./docs/templates/toolkit-walkthrough.md"><strong>跟着案例走一遍工具箱</strong><span>用合成的 Python 学习案例，示范状态记录、AI 协作、证据留存与七天复测。</span></a>
     <a class="quick-start-action" href="./docs/reference/reading-map.md"><strong>按眼前的问题进入</strong><span>七个入口：重新开始、练一项英语能力、海外岗位、资料没有作品、记录没有变化、帮助孩子、容量很小。</span></a>
   </div>
   <p class="quick-start-cycle">想走完一个周期？从 <a href="./docs/templates/90-day-cycle.md">九十日行动总表</a>开始，把一次练习带进真实项目和生活。</p>

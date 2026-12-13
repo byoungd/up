@@ -39,6 +39,12 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-13 Reader tool onboarding
+
+#### Changed
+
+- Replaced the duplicate story link in the bilingual homepage quick start with a worked toolkit example, so readers can choose a story, a practical walkthrough, or a problem-based route.
+
 ### 2026-12-13 Homepage promise polish
 
 #### Changed
