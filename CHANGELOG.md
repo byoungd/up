@@ -39,6 +39,15 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-13 CI and repository profile
+
+#### Changed
+
+- Merged GitHub Pages deployment into the main CI workflow. Deployment now uses the validated Pages artifact and waits for content checks and browser smoke tests, with Pages and OIDC permissions scoped to the deploy job.
+- Scoped workflow cancellation by branch and pull request so a newer main run cancels an older pending publish and separate pull requests remain independent.
+- Updated the repository description and homepage to match the bilingual guide and its GitHub Pages reading site.
+- Added a current project status snapshot with repository, publication, and CI findings while preserving older audit dates and unresolved content-review items.
+
 ### 2026-09-07 link-audit hardening
 
 #### Changed

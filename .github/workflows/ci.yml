@@ -4,9 +4,14 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || format('ref-{0}', github.ref) }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -37,6 +42,11 @@ jobs:
           name: site-preview
           path: docs/.vitepress/dist/
           retention-days: 14
+      - name: Upload GitHub Pages artifact
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs/.vitepress/dist
       - name: Generated files are committed
         run: |
           npm run sync:content
@@ -60,3 +70,64 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 7
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: [validate, smoke]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+      - name: Verify published entry points
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          entries=(
+            $'/|人生进阶指南'
+            $'/en/|Life Level-up Guide'
+            $'/threads/part-3/5-evidence-and-transfer|证据篇：变化要如何被看见'
+            $'/en/threads/part-3/5-evidence-and-transfer|Evidence: How Change Becomes Visible'
+          )
+          for entry in "${entries[@]}"; do
+            IFS='|' read -r path expected_title <<< "$entry"
+            url="${PAGE_URL%/}${path}"
+            body="$(curl --fail --location --retry 8 --retry-delay 5 --connect-timeout 15 --max-time 45 "$url")"
+            if ! grep -Fq "$expected_title" <<< "$body"; then
+              printf 'Unexpected title for %s; expected %s\n' "$url" "$expected_title" >&2
+              exit 1
+            fi
+            if ! grep -Fq "name=\"build-revision\" content=\"$EXPECTED_SHA\"" <<< "$body"; then
+              printf 'Unexpected build revision for %s; expected %s\n' "$url" "$EXPECTED_SHA" >&2
+              exit 1
+            fi
+          done
+
+          downloads=(
+            $'/downloads/life-level-up-guide-zh.epub|application/epub+zip|0-3|504b0304'
+            $'/downloads/life-level-up-guide-en.epub|application/epub+zip|0-3|504b0304'
+            $'/downloads/life-level-up-guide-zh.pdf|application/pdf|0-4|255044462d'
+            $'/downloads/life-level-up-guide-en.pdf|application/pdf|0-4|255044462d'
+          )
+          for entry in "${downloads[@]}"; do
+            IFS='|' read -r path expected_type byte_range expected_signature <<< "$entry"
+            url="${PAGE_URL%/}${path}"
+            headers="$(curl --fail --head --location --retry 8 --retry-delay 5 --connect-timeout 15 --max-time 45 "$url")"
+            if ! grep -Fiq "content-type: ${expected_type}" <<< "$headers"; then
+              printf 'Unexpected content type for %s; expected %s\n' "$url" "$expected_type" >&2
+              exit 1
+            fi
+            signature="$(curl --fail --silent --show-error --location --retry 8 --retry-delay 5 --connect-timeout 15 --max-time 45 --range "$byte_range" "$url" | od -An -tx1 | tr -d ' \n')"
+            if [[ "$signature" != "$expected_signature" ]]; then
+              printf 'Unexpected file signature for %s; expected %s, received %s\n' "$url" "$expected_signature" "$signature" >&2
+              exit 1
+            fi
+          done
