@@ -1,7 +1,7 @@
 ---
 title: How to Read This Book
 description: A route for a first-time reader of Still Here — start with the story or the method, enter by the problem in front of you, return after an interruption, and leave one page of promises.
-updated: 2026-11-23
+updated: 2026-12-14
 ---
 
 # How to Read This Book
@@ -26,6 +26,8 @@ Read from beginning to end and pass through four changes:
 ### Read it like a workshop
 
 Jump straight to the block in front of you from the [Reading Map](../../reference/reading-map.md), the contents, or the [Glossary](../../reference/glossary.md). Stop after a section, write one judgment, do one exercise, or keep a first-version sample. Later, use the [Evidence Chain](../../templates/evidence-chain.md) and the [Weekly Review](../../templates/weekly-review.md) to check whether it transferred to a new task. You do not need to remember the whole book. You only need the next action to be clearer.
+
+If the toolkit is new to you, start with the [worked toolkit example](../../templates/toolkit-walkthrough.md). It shows, through a synthetic case, how to save state, plan one AI collaboration, keep independent evidence, and retest after seven days. Then return to the [Toolkit Overview](../../templates/toolkit.md) and choose your own worksheet.
 
 The two ways do not conflict. Reading straight through shows why the method is arranged this way; reading by need lets the method work today.
 

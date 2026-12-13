@@ -5,7 +5,35 @@
   <id>https://byoungd.github.io/up/feeds/updates.xml</id>
   <link href="https://byoungd.github.io/up/feeds/updates.xml" rel="self" />
   <link href="https://byoungd.github.io/up/" />
-  <updated>2026-12-13T00:00:00+08:00</updated>
+  <updated>2026-12-14T00:00:00+08:00</updated>
+  <entry>
+    <title xml:lang="zh-CN">下载中心｜人生进阶指南</title>
+    <id>https://byoungd.github.io/up/book-downloads</id>
+    <link href="https://byoungd.github.io/up/book-downloads" />
+    <updated>2026-12-14T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Download Center | Life Level-up Guide</title>
+    <id>https://byoungd.github.io/up/en/book-downloads</id>
+    <link href="https://byoungd.github.io/up/en/book-downloads" />
+    <updated>2026-12-14T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">How to Read This Book</title>
+    <id>https://byoungd.github.io/up/en/threads/part-0/reader-guide</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-0/reader-guide" />
+    <updated>2026-12-14T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">A route for a first-time reader of Still Here — start with the story or the method, enter by the problem in front of you, return after an interruption, and leave one page of promises.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">如何读这本书</title>
+    <id>https://byoungd.github.io/up/threads/part-0/reader-guide</id>
+    <link href="https://byoungd.github.io/up/threads/part-0/reader-guide" />
+    <updated>2026-12-14T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">给第一次打开《人生进阶指南》的读者一条可选择的路线：先读故事还是先学方法，如何按问题进入，怎样在中断之后回来，以及这一页可以留下的承诺。</summary>
+  </entry>
   <entry>
     <title xml:lang="zh-CN">人生进阶指南｜一个普通人的失败、恢复与重新学习</title>
     <id>https://byoungd.github.io/up/</id>
@@ -14,25 +42,11 @@
     <summary xml:lang="zh-CN">《人生进阶指南》中英双语开放书稿：以低谷与恢复为主线，从英语、AI 与真实项目出发，用可复测的行动把改变交给时间。</summary>
   </entry>
   <entry>
-    <title xml:lang="zh-CN">下载中心｜人生进阶指南</title>
-    <id>https://byoungd.github.io/up/book-downloads</id>
-    <link href="https://byoungd.github.io/up/book-downloads" />
-    <updated>2026-12-13T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。</summary>
-  </entry>
-  <entry>
     <title xml:lang="en-US">Still Here: A Field Guide to Beginning Again</title>
     <id>https://byoungd.github.io/up/en/</id>
     <link href="https://byoungd.github.io/up/en/" />
     <updated>2026-12-13T00:00:00+08:00</updated>
     <summary xml:lang="en-US">A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">Download Center | Life Level-up Guide</title>
-    <id>https://byoungd.github.io/up/en/book-downloads</id>
-    <link href="https://byoungd.github.io/up/en/book-downloads" />
-    <updated>2026-12-13T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Who This Book Is For — and Not For</title>
@@ -89,13 +103,6 @@
     <link href="https://byoungd.github.io/up/en/threads/part-0/copyright" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="en-US">The edition, titles, byline, licence, non-medical boundary, source rules, and citation format for Still Here, and a plain statement that no publisher or ISBN is attached.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">How to Read This Book</title>
-    <id>https://byoungd.github.io/up/en/threads/part-0/reader-guide</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-0/reader-guide" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">A route for a first-time reader of Still Here — start with the story or the method, enter by the problem in front of you, return after an interruption, and leave one page of promises.</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Book Roadmap</title>
@@ -201,13 +208,6 @@
     <link href="https://byoungd.github.io/up/threads/part-0/copyright" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">说明《人生进阶指南》的版本、书名、作者署名、许可证、非医疗建议、来源规则与引用方式，并说明本书没有出版机构与 ISBN。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">如何读这本书</title>
-    <id>https://byoungd.github.io/up/threads/part-0/reader-guide</id>
-    <link href="https://byoungd.github.io/up/threads/part-0/reader-guide" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">给第一次打开《人生进阶指南》的读者一条可选择的路线：先读故事还是先学方法，如何按问题进入，怎样在中断之后回来，以及这一页可以留下的承诺。</summary>
   </entry>
   <entry>
     <title xml:lang="zh-CN">本书路线图</title>
