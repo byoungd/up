@@ -44,6 +44,7 @@ All notable project-level changes are documented here. Content pages retain thei
 #### Changed
 
 - Refined the Chinese and English prologues to offer a clearer first reading path, hand off full navigation to the reader guide and reading map, and keep the opening focused on one next step.
+- Aligned the bilingual reader-fit page with the distinct roles of the reader guide and book roadmap, so its promised reading paths lead to the right page.
 - Rebuilt both EPUB editions and refreshed the publication downloads after the manuscript update.
 
 ### 2026-12-13 CI and repository profile

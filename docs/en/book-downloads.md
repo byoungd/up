@@ -15,7 +15,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>8c0ae0b00cb8467ba0226d23afcab9e06a8930254222fdb87446894603a693e6</code>
+      <code>6f39b4bfb9f5a7e205440b70f97c7c5e0df7d1a7155e54c7cd7b19756d1809c7</code>
     </details>
   </section>
   <section class="download-card">
@@ -24,7 +24,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>b8f09fbbeea02df47460d27d1005ccb52f372d8c4f27344f1a8b9573574f1807</code>
+      <code>5a446bc1d69c772bde96a8a42af2de399f54ee209407e434deb609d32af67b87</code>
     </details>
   </section>
   <section class="download-card">
@@ -33,7 +33,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>64bf2288a5ac52c11deccf6bc597186cfbf8be7bbce725ce4cf926878e88320e</code>
+      <code>33f63dd6a6cd2f62490987c408b9cf73b5884ea9cd613e71515574f76b14710f</code>
     </details>
   </section>
   <section class="download-card">
@@ -42,7 +42,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>e4c2ec397a20bb1b5effb4184174d617507da30210b516e54f6c2c5c08efdc0f</code>
+      <code>6cb2071d23386bdea03686454b27845434ed83c6630cf9946dc629f82730c63e</code>
     </details>
   </section>
 </div>

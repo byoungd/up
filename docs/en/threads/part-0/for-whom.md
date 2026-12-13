@@ -1,7 +1,7 @@
 ---
 title: "Who This Book Is For — and Not For"
 description: An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.
-updated: 2026-11-23
+updated: 2026-12-13
 ---
 
 # Who This Book Is For — and Not For
@@ -38,4 +38,9 @@ Pausing is not quitting, asking for help is not weakness, and recalibrating is n
 
 ## Continue Reading
 
-If you have decided to continue, [How to Read This Book](reader-guide.md) offers three reading paths and four kinds of traces to leave behind. If your capacity is small today, start with [Recovery: Catch Yourself Before You Push Forward](../part-2/recovery.md), or let [My Story](../part-2/my-story.md) show you how one person began from the lowest point. If you only want one small action, open [Learning State](../../templates/learning-state.md) and write the problem, the clues you have, the minimum action, and the boundary.
+If you have decided to continue, choose a next step that fits what you need today:
+
+- To choose between reading in sequence and reading by need, start with [How to Read This Book](reader-guide.md), then carry one action from the page into your day.
+- To follow a story-first route, a method-first route, or a route for days when you have little capacity, see the [Book Roadmap](roadmap.md).
+- If your capacity is small today, start with [Recovery: Catch Yourself Before You Push Forward](../part-2/recovery.md), or begin with [My Story](../part-2/my-story.md). Safety comes first. There is no homework to catch up on.
+- If you want one small action, open [Learning State](../../templates/learning-state.md) and write the problem, the clues you have, the minimum action, and the boundary.
