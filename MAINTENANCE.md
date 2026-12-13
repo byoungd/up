@@ -115,12 +115,12 @@ Playwright 的 `test-results/` 和 `playwright-report/` 只保存失败诊断与
 
 1. 运行 `npm ci`、`npm run check`、`npm run book:validate`、`npm run docs:build` 和 `npm run test:smoke`。PDF 命令使用安装了 `requirements-pdf.txt` 的 Python；需要选择特定解释器时设置 `PDF_PYTHON`。
 2. 在拉取请求的 `site-preview` 构建产物中检查待发布站点。
-3. 合并到 `main` 后，由 GitHub Pages Actions 工作流部署。
-4. 部署后检查中文首页、英文首页、代表性章节、搜索、语言切换和旧 hash 跳转。
+3. 合并到 `main` 后，CI 工作流并行执行完整校验和浏览器烟测。校验任务生成并上传 Pages artifact，部署任务等待两个门禁通过后发布同一提交的产物。
+4. 部署后检查中文首页、英文首页、代表性章节和构建版本标记，并校验中英文 EPUB/PDF 的响应类型和文件签名。手动触发 CI 工作流时，只有选择 `main` 分支才会部署。
 
-仓库的 Pages 发布源必须保持为 **GitHub Actions**，不要切回按分支发布的 Legacy 模式（历史配置为 `master:/docs`）；`deploy.yml` 会在发布后请求中文首页、英文首页和代表性章节，并校验每个入口的期望标题与当前提交的 `build-revision`。正文使用 VitePress clean URLs，文章入口按无尾斜杠路径检查；任何公开入口返回非成功状态、错误页面或旧构建标识都会使部署失败。
+仓库的 Pages 发布源必须保持为 **GitHub Actions**，不要切回按分支发布的 Legacy 模式（历史配置为 `master:/docs`）。CI 工作流会在发布后请求中文首页、英文首页和代表性章节，并校验每个入口的期望标题与当前提交的 `build-revision`。正文使用 VitePress clean URLs，文章入口按无尾斜杠路径检查；任何公开入口返回非成功状态、错误页面或旧构建标识都会使部署失败。
 
-Pages 发布组启用 `cancel-in-progress`：快速连续提交时，旧的构建或部署会被取消，只允许最新提交继续发布。需要回看旧版本时，应从 Git 历史或 CI 构建产物查看，不要依赖线上页面暂时保留旧内容。
+CI 并发按分支和 PR 编号分组，并启用 `cancel-in-progress`：同一主分支有新提交时，旧校验或部署会被取消，避免较慢的旧构建覆盖新站点；同一 PR 的旧运行也会被新提交替代，不同 PR 互不取消。需要回看旧版本时，应从 Git 历史或 CI 构建产物查看，不要依赖线上页面暂时保留旧内容。
 
 GitHub Actions 不包含分析脚本、广告或用户追踪器。
 
