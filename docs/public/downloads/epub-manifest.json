@@ -8,18 +8,18 @@
       "language": "zh-CN",
       "chapters": 88,
       "images": 20,
-      "bytes": 2808981,
-      "sha256": "6cb2071d23386bdea03686454b27845434ed83c6630cf9946dc629f82730c63e",
-      "sourceSha256": "e623a21e3c1f1b99613d6960472871bc56223734b47c4aa535319bdf93dceb17"
+      "bytes": 2809111,
+      "sha256": "4db416baa52e18dc39838a7b93b0195666d3c4dfb289ff75fedc187ad7a52237",
+      "sourceSha256": "5e0550ffdbae871b2f847acb20be052fd6f2f30d30d05a78ed78e7cc8cc445c0"
     },
     "en-US": {
       "file": "life-level-up-guide-en.epub",
       "language": "en-US",
       "chapters": 88,
       "images": 20,
-      "bytes": 2767689,
-      "sha256": "33f63dd6a6cd2f62490987c408b9cf73b5884ea9cd613e71515574f76b14710f",
-      "sourceSha256": "d19d63dc4df4748081c49ba27acf5ec8851624a8d1a02b064614f65a67f7b78c"
+      "bytes": 2767813,
+      "sha256": "f78a73766c5156a0b2d42bc37f6092bb78bb78b4108fff9f1a351fa3f7ebf4fb",
+      "sourceSha256": "5765f6fbb0cec37401da9e0cbaeca6c86ac76a8f1c2282e4817b51d83c1c6cec"
     }
   }
 }

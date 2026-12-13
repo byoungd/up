@@ -39,6 +39,12 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-14 Reader guide tool path
+
+#### Changed
+
+- Linked the bilingual reader guide directly to the worked toolkit example, so first-time readers can learn the tool flow without returning to the homepage.
+
 ### 2026-12-13 Reader tool onboarding
 
 #### Changed

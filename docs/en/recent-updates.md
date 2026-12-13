@@ -1,7 +1,7 @@
 ---
 title: Recent Updates | Still Here
 description: Recent changes from the Still Here changelog and page review dates, with links to bilingual topic hubs and practice pages.
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Recent Updates
@@ -10,15 +10,15 @@ This list combines dated project changes from the changelog with the latest revi
 
 ## Latest 20 updates
 
+- **2026-12-14** · [Download Center | Life Level-up Guide](./book-downloads) — Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.
+- **2026-12-14** · [How to Read This Book](./threads/part-0/reader-guide) — A route for a first-time reader of Still Here — start with the story or the method, enter by the problem in front of you, return after an interruption, and leave one page of promises.
 - **2026-12-13** · [Still Here: A Field Guide to Beginning Again](./) — A bilingual open manuscript about failure, recovery, and relearning — with English, AI, real work, and evidence, from Life Level-up Guide.
-- **2026-12-13** · [Download Center | Life Level-up Guide](./book-downloads) — Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.
 - **2026-12-13** · [Who This Book Is For — and Not For](./threads/part-0/for-whom) — An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.
 - **2026-12-13** · [Prologue: Do Not Rush to Change Your Life](./threads/part-0/prologue) — Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.
 - **2026-11-23** · [Bibliography](./reference/bibliography) — The studies, official guidance, and specifications actually cited in Still Here, grouped by subject and mapped to the chapter that uses each source.
 - **2026-11-23** · [Reading Map: Enter by Problem](./reference/reading-map) — Seven doorways into Still Here, a table for choosing one English skill, one complete reading arc, and the four traces worth leaving from every chapter.
 - **2026-11-23** · [Sources, Citation, and Verification](./reference/sources-and-citation) — How Still Here separates research findings, personal experience, and untested hypotheses, how AI material is rechecked, and how to cite the book correctly.
 - **2026-11-23** · [Copyright, Edition, and Citation](./threads/part-0/copyright) — The edition, titles, byline, licence, non-medical boundary, source rules, and citation format for Still Here, and a plain statement that no publisher or ISBN is attached.
-- **2026-11-23** · [How to Read This Book](./threads/part-0/reader-guide) — A route for a first-time reader of Still Here — start with the story or the method, enter by the problem in front of you, return after an interruption, and leave one page of promises.
 - **2026-11-23** · [Book Roadmap](./threads/part-0/roadmap) — A six-part map of Still Here, three reading paths through it, and a way to begin when you have five minutes or very little capacity today.
 - **2026-11-23** · [Learning English with AI: From Practice to Real Delivery](./threads/part-1/7-ai) — Use English baselines, authentic material, guided practice, four-skill feedback, and delayed retesting instead of outsourcing English ability to one AI product.
 - **2026-11-23** · [Part II: Learning Again, Opening Input](./threads/part-1/open-input) — After catching yourself, begin again from English as one concrete training ground: build a real baseline, and let input pass through recall, expression, and feedback until it works in a new situation.

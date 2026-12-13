@@ -1,7 +1,7 @@
 ---
 title: Download Center | Life Level-up Guide
 description: Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Download the Life Level-up Guide
@@ -15,7 +15,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>6f39b4bfb9f5a7e205440b70f97c7c5e0df7d1a7155e54c7cd7b19756d1809c7</code>
+      <code>e092e5ae33e6474155471838c799683fd6367e90038268eae33d2902671a4f1a</code>
     </details>
   </section>
   <section class="download-card">
@@ -24,7 +24,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>5a446bc1d69c772bde96a8a42af2de399f54ee209407e434deb609d32af67b87</code>
+      <code>20d2fa6af4a188178cba539dc194c7b323a002abf6de1848be089f07b7ac17c2</code>
     </details>
   </section>
   <section class="download-card">
@@ -33,7 +33,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>33f63dd6a6cd2f62490987c408b9cf73b5884ea9cd613e71515574f76b14710f</code>
+      <code>f78a73766c5156a0b2d42bc37f6092bb78bb78b4108fff9f1a351fa3f7ebf4fb</code>
     </details>
   </section>
   <section class="download-card">
@@ -42,7 +42,7 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
     <a class="download-action" href="../downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>6cb2071d23386bdea03686454b27845434ed83c6630cf9946dc629f82730c63e</code>
+      <code>4db416baa52e18dc39838a7b93b0195666d3c4dfb289ff75fedc187ad7a52237</code>
     </details>
   </section>
 </div>
