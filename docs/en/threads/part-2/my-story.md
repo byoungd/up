@@ -1,269 +1,191 @@
 ---
-title: "My Story: Failure, Recovery, and Starting Again"
-description: A personal account of business setbacks, entrepreneurial losses, disrupted health and life, and finding the courage to act again after returning home.
-updated: 2026-11-23
+title: "My Story: After Coming Home"
+description: A personal account of entrepreneurship, love, a body under strain, and the slow return to ordinary life after going home.
+updated: 2026-12-14
 ---
 
-# My Story: Failure, Recovery, and Starting Again
+# My Story: After Coming Home
 
-> Content note: this chapter includes business failure, prolonged insomnia, severe stress, and past suicidal thoughts. It is a personal account, not medical, mental-health, legal, or financial advice. If you are in immediate danger, contact someone you trust and qualified local support first. If reading becomes distressing, pause and ask someone trustworthy to stay with you.
+> Content note. This chapter includes business failure, prolonged insomnia, severe stress, and past suicidal thoughts. It records personal experience. For medical, mental-health, legal, or financial concerns, contact a qualified professional. If you are in immediate danger, contact someone you trust and qualified local support. If reading becomes distressing, pause and ask someone trustworthy to stay with you.
 
 ## Narrative Boundary
 
-This is a memory written from my position, not a shared version from everyone involved. Partners, colleagues, and friends are anonymised or described generally; details about the child and other third parties are kept only when needed to understand the event. Dates, amounts, and physical experiences come from my records and memory and may contain error. Emotional interpretation is not a factual judgment about another person. Photographs and stories involving others remain only with necessary permission and respect for deletion requests.
+This is a memory written from my position, not a shared account from everyone involved. My partner, colleagues, and friends are anonymised or described in general terms. Details about my child and other third parties are included only when needed to understand what happened. Dates, amounts, and physical experiences come from memory and records and may be imprecise. An emotional judgment is not a factual verdict about another person. Photographs and stories involving others remain here only with necessary permission and respect for requests to remove them.
 
-If you want to treat this memory as learning material, read [Narrative and Evidence: Do Not Turn Experience into Fate](narrative-and-evidence.md) first, then return to ask which parts are facts, which are my interpretations, and which conclusions must remain open.
+The passages about Mr. Gong (a pseudonym) mainly describe the conflicts I remember from the company’s later years. They are not enough to define him or offer a complete judgment of him.
 
-## What Failure Cost Me
+If you want to read this as a learning exercise, start with [Narrative and Evidence: Do Not Turn Experience into Fate](narrative-and-evidence.md). Then return to ask what is fact, what is my interpretation, and which conclusions must remain open.
 
-Hi, I’m Han Xiankai. This is the story of one particularly absurd chapter of my life in the internet industry.
+## A Message from My Mother
 
-On April 1, 2017, I joined a tech company in Nanjing as a regular front-end developer. We were building software for lawyers and law firms. The first version had been outsourced. The code had no comments, no project management, and no real structure. To make things worse, there was no product manager. Most product ideas came directly from the boss’s intuition.
+After I returned to my hometown, Mom sent me a message every day telling me to come eat. Without her reminder, I probably would not have eaten. I had a child of my own, yet needed one ordinary sentence from my mother to remember to look after myself. It embarrassed me. It was also the first time I admitted that willpower alone could not get me through what was in front of me.
 
-In my first month there, the timeline module I was responsible for was revised more than twenty times. That level of churn was exhausting.
+That message did not solve my life. It put the next small thing before me. To explain how I reached that point, I have to go further back.
 
-Still, a month later, the first version finally went into testing and roughly matched what the boss wanted. After that, I led a front-end rewrite based on Vue. We spent more than half a year rebuilding it and eventually shipped. Sales started, and we thought the product would at least make some noise in the industry. It did not. For a long time, we could not close a single deal.
+## Early Success
+
+At university, I made an iOS jailbreak plugin and published it in the Cydia Store. It began as an exercise on my computer. Later, strangers installed and used it, and it brought in income.
+
+After that, I began making and selling WordPress themes. I saw how widely the platform was used around the world and thought there was room to build something. That work went well too. Later, an entrepreneur who had built a business around premium domain names began moving into digital currency. As an early member of the team, I unexpectedly received some Bitcoin without setting out to acquire it. I paid little attention and eventually forgot about it. Years later, when I began formal entrepreneurship, I remembered the episode. Looking back, I call it a “foreshadowing.” That is my interpretation now, not an investment promise or advice.
+
+Later website-design and internet projects also brought users and income. Looking back, those results came from effort, timing, and luck. At the time, I took the early successes as a promise about what would come next. I began to believe that if I dared to try and worked hard, the next venture would succeed too.
+
+## 2017, I Chose to Stay
+
+On 1 April 2017, I joined a technology company in Nanjing as a regular front-end developer. We were building software for lawyers and law firms. The first version had been outsourced. The code had no comments, project management was chaotic, and there was no product manager. The boss made many product decisions directly.
+
+In my first month, the timeline module I owned was revised more than twenty times. After the first version went into testing, I led a front-end rewrite in Vue. More than half a year later, we finally released the product. We thought it would make at least some noise in the industry. For a long time, we made no sales.
 
 ![Office environment](../../../assets/company.jpeg)
 
-As the company struggled, salaries did not grow with time. A lot of people left. Watching old coworkers leave one after another, often with deep resentment toward the company, felt terrible.
-
-From the beginning, I truly believed in the product. Even as the team turned over again and again, and even though my pay did not increase at all in those early years, I chose to stay.
-
-Eventually, I became one of only two people who stayed throughout the whole journey. I went from an ordinary employee to department leader, then general manager, and step by step toward becoming a partner.
-
-That was how the absurd story really began.
-
-To devote myself fully to work, there was one part of life I cannot leave out: love.
+The company struggled. Pay stayed flat for years, and colleagues left one after another, disappointed. I believed in the product and stayed. In time, I went from ordinary employee to department head, general manager, and then partner. I became one of only two people who stayed for the whole journey. For years, I treated staying as a kind of loyalty and did not ask soon enough whether it was still the right choice.
 
 ### Love
 
-I was lucky enough to meet someone I truly loved at the right age. Her name was Ruohan (a pseudonym). In [this guide, then called *English-level-up-tips*](https://github.com/byoungd/up), I once used Gu Cheng’s words to describe how I felt when I first met her:
+In 2017, I met Ruohan (a pseudonym). In [this English-learning guide](https://github.com/byoungd/up), I once borrowed a poem by Gu Cheng to describe how I felt when I first met her.
 
-> The grass is bearing its seeds.  
-> The wind is shaking its leaves.  
-> We stand together, saying nothing, and that is already beautiful.
+On 19 August, we went to Shanghai together and took many photographs along the Bund. Even now, when those pictures appear on my phone, I tend to scroll past them quickly.
 
-On August 19, 2017, I went with her to Shanghai for something deeply significant. We took many photos on the Bund that day. Even now, whenever I see those photos, I still feel like crying. To this day, if they appear on my phone, I quickly scroll past them on purpose. I still do not have the courage to relive that pain.
+It was a beautiful night, and the wind along the Bund felt gentle. Rows of bank buildings stood under the night sky. We both tried to keep the other from seeing how low we felt. Something was happening, and there was nothing we could do about it. I talked on and on about the future. She began to cry without a sound. I did not notice for a while. Then she turned away from me.
 
-That night was beautiful, but the air was heavy with pressure. Looking at the rows of bank buildings on the Bund and enjoying the night breeze, we both tried hard not to let the other person feel our emotions sinking, because we both knew that something was happening and there was nothing we could do about it.
+I once described that moment as the first time I saw her vulnerability, and as proof that I had fallen in love with her. Now I understand that those were my interpretations, not an answer she gave me. I do not know what she was thinking. I remember only that I was talking about the future while she cried, and that I noticed too late. That scene began to teach me that loving someone cannot mean only imagining a better life for them. It also means stopping to hear what they are living through now.
 
-At one point, while I was talking with great confidence about our bright future, she suddenly cried. Not loudly. Silently. I only realized it after she had been crying for a while. She seemed to understand that the future I was describing might not really have a place for her. She turned away from me, and in that moment I saw her vulnerability.
+We later married and had a child. Love did not shield us from the pressure that followed. It brought our choices close to each other, and made their effects impossible to ignore.
 
-That was also the moment I realised I truly loved her, and began to understand that love is not designing happiness for another person. It is choosing to face uncertainty together.
+## Expanding the Ventures
 
-#### If Love Has an Echo
+To expand my business, I invested in a bathhouse and a hot-spring resort, and tried private-club projects. The losses were severe. According to the records I kept, the resort lost about RMB 30 million. Losses from the club projects were separate. This is a personal estimate that still needs to be checked against financial records. Faced with the losses, I thought for a time only about how to get the money back. What shook was not just my finances but my trust in my own judgment.
 
-Later, we got married and had a lovely son.
+![Some of the projects I tried](../../../assets/things.jpeg)
 
-### Early Technical Ventures
+![Hot-spring resort project](../../../assets/car.jpeg)
 
-While I was at university, I created an iOS jailbreak plugin and published it through the Cydia Store. It became a real product used by strangers and brought in meaningful income. Later, I noticed how widely WordPress was used around the world and began developing and selling WordPress themes, which also became highly successful. Later still, Bitcoin came into my view: an older entrepreneur who had built a business around premium domain names began laying out a digital-currency venture, and I unexpectedly received some Bitcoin as one of the early team members without deliberately planning it. I did not pay much attention and eventually forgot about it. Years later, when I began formal entrepreneurship, I realised that the episode had planted a seed for larger ventures I would start afterward. This is hindsight about my own life, not an investment promise or advice.
+I also ran small food businesses. A relative opened a Huainan beef-soup shop in Nanjing and did well. My cousin opened a second shop, and it did even better. After studying the business, I opened one too. It performed far beyond what I expected. I handled the design and renovation myself, broadened the menu, and opened a second shop, then a third.
 
-Before I turned thirty, I often felt unstoppable. The plugin and theme businesses I started at university, followed by web-design and internet projects, brought real users or income; the small food businesses later generated good cash flow, and I rose through a software company to become a partner. Each result strengthened my belief that if I dared to try and worked hard, the next venture would succeed too. Looking back, those results included effort, timing, and luck. At the time, I treated earlier success as a promise about the future.
+![The workstation I put together](../../../assets/desk.jpeg)
 
-Later, to expand my business, I invested in a bathhouse and a hot-spring resort, and also tried private-club projects. The losses were heavy, and I struggled to accept them. According to the records I kept at the time, the hot-spring resort project lost approximately RMB 30 million; losses from the club projects are separate. These figures are personal estimates and require financial records for verification. The certainty that I could make things work was shaken. I became frightened, panicked, and anxious, at times thinking only about how to recover what I had lost. The losses shook my finances and my trust in my own judgment.
-
-![Some of the ventures I tried](../../../assets/things.jpeg)
-
-![Resort project](../../../assets/car.jpeg)
-
-### Food Business
-
-One of my relatives opened a Huainan beef soup shop in Nanjing and did very well. Later my cousin opened a second one, and business was extremely good. After studying the category a bit, I opened one myself, and it performed far better than I had expected.
-
-Then I started handling the design, renovation, and branding choices myself, and gradually expanded the product range. I opened a second store, then a third.
-
-![The workstation I built for myself](../../../assets/desk.jpeg)
-
-To make the products look better on food delivery platforms, I taught myself photography and Photoshop and created a full set of product images by hand.
+To make the food stand out on delivery platforms, I taught myself photography and Photoshop and made a full set of product images.
 
 ![Food product photo](../../../assets/nrt.webp)
 
-Those small food businesses were genuinely exhausting, but the cash flow was strong. Although those stores gradually shut down during the pandemic years, they made me a decent amount of money before that. That money later became part of the capital that allowed me to become a partner in the software company. During that period, I also bought my Dream Car.
+Small food businesses were hard work, but their cash flow was good. The shops gradually closed during the pandemic years. Before that, they had earned enough to help fund my later partnership in the software company and to buy the car I had once dreamed of owning.
 
-### A Second Attempt: Entertainment
+### A Second Attempt in Nightlife
 
-After the bathhouse and resort projects, I tried entrepreneurship again in the entertainment industry, operating bars including Hutao Li and Oscar. They were profitable at first, but that period was short. After going through the pandemic, they ended in heavy losses again. Early profits had made the new direction feel promising, but a good start could not prove that a business would survive a full cycle. I do not want to invent a single cause for the losses from memory; I can only acknowledge that the result exceeded my judgment at the time.
+After the bathhouse and resort, I tried the entertainment business, operating bars including Hutao Li and Oscar. They were profitable at first, but only for a short time. After the pandemic, they ended in heavy losses. The early profits made the direction seem workable, but did not prove that the business could survive a full cycle. I do not want to invent causes for the losses from memory.
 
-### Running the Company
+## 2022, the Company Came Apart
 
-Once the company’s income and expenses were roughly balanced, we moved into a bigger office. Standing in front of an unfinished display wall, I imagined a very good future.
+When the company’s income and expenses were roughly balanced, we moved into a bigger office. I stood in front of an unfinished display wall and imagined a bright future.
 
 ![New office](../../../assets/office.jpg)
 
-To create a better working environment, I hired more young staff, improved employee benefits step by step, and organized dinners and hangouts every so often.
+We hired younger colleagues, improved benefits, and held dinners and other activities from time to time.
 
-The photo above is a precious picture of me with our front-end leader, Nas.
+The good period did not last. In early 2022, software sales fell sharply, and we could not find a solution. The product had grown large and unwieldy, with too many defects. Customers frequently reported problems. I knew it was not as reliable as I wanted it to be.
 
-But the good period did not last long. Starting in early 2022, software sales fell off a cliff, and we could not find a solution. I had never been truly satisfied with the product. It was huge, bloated, and full of bugs. Frankly speaking, it was a mess. Customers said there was a bug every three steps and called it garbage. If the price had not been so low, some of them might have sued us.
+![Software product page](../../../assets/product1.webp)
 
-![Product page](../../../assets/product1.webp)
-
-To solve some core problems, I brought in my high school deskmate, who was then doing container security at ByteDance. He had always been someone special in my mind. After he joined us, he discovered some extremely serious issues.
+To address key problems, I brought in my high-school deskmate, who was then working in container security at ByteDance. He had always been someone I admired. After he joined us, he found serious problems.
 
 ![Product design draft](../../../assets/product-ds.webp)
 
-First, the project structure was outdated, and many parts had serious performance and security problems. Second, some of the “AI” features were not generated through any actual model training at all. They were basically powered by Elasticsearch search behavior. We had spent years talking about big data, but in reality a lot of it was just preset outputs wrapped around business requirements.
+The project structure was outdated, with performance and security issues in many places. Some features presented as “big data” and “AI” had no usable dataset or training process behind them. In practice, they relied on Elasticsearch search and preset results. We had thought we owned core assets. Later, I saw how much was only a stack of features, while much of our effort had gone into adapting the product for multiple platforms and adding more modules.
 
-That meant what we had been treating as core assets were, in truth, mostly junk. Meanwhile, we had spent most of our time on multi-platform adaptation, UI polish, and stuffing the product with miscellaneous features.
+We kept refining the interface and small details while harder questions remained unanswered. Where did the data come from? How would we check its quality? Who could confirm that the system's results were reliable? We had spent years talking about big data without building its foundation. When I understood the scale of that gap, a chill went through me.
 
-We kept iterating on UI and experience details, but the real problem was that there was no usable dataset. The so-called big data extraction had no meaningful training samples behind it, which meant nothing real could be trained.
+By then we were stuck. Continuing to change the old architecture made each revision more expensive. Rebuilding it would cost more than the company had.
 
-In other words, the team that had been “doing big data” for years had never even built the dataset properly.
+One night I stayed late with the other two partners to discuss what to do. Mr. Gong (a pseudonym), the company’s largest shareholder, was close to breaking. He kept asking, “Tell me, can this still be done?”
 
-When I realized how serious that was, I felt a chill down my back.
+I understood why he kept asking. He had put more than ten million yuan into the company, all his own money, with no outside investment. I had put in several million too. That night, I could not find the words to explain what those sums meant to us.
 
-At that stage, we were trapped. Continuing to iterate on the old foundation meant staying in a total garbage pile of code that was almost impossible to move. Rebuilding it would require far more money than the company still had.
+Later, Mr. Gong lost his temper and slammed the forty-page employee handbook he had written onto the conference table. Some things had become difficult to continue, but we were still reluctant to let go of our hopes.
 
-One night I stayed late in the office discussing this with the other two partners. Mr. Gong, our largest shareholder, was close to breaking and kept asking whether the project could still be done.
+As the company ran short of money, salaries were delayed and we looked for loans. Under mounting pressure, management shifted toward stricter attendance rules, fewer benefits, overtime I felt had little purpose, and increasingly detailed reports. The team grew tired. I thought the company’s end was near. I strongly opposed those practices, but one sentence stopped the argument: “I put in the most money. I make the decisions.”
 
-I understood his emotions. He had already put more than ten million RMB into the company, all of it his own money. Not a single cent came from outside investors. I had also put in several million myself. It is hard to describe how everyone felt at that point.
+In June 2022, Mr. Gong and I began to clash over how the company should be run. I felt my own management decisions were being overridden harshly. Around then, my health began to fail. My stomach hurt, and I was later diagnosed with erosive gastritis. Then I stopped sleeping, and the stomach problems worsened. After I contracted COVID, my vision blurred. I lost my appetite and felt pain move around my body. I thought I might not be able to keep going.
 
-Later, he slammed his forty-page employee management handbook onto the meeting table like a madman. The sound was so loud it felt like the office might collapse. In truth, some things had already become impossible to continue. We were just still holding onto illusions.
+By September, the atmosphere in the office had grown so bad that people no longer wanted to come in. Everyone resigned, and the company came to an end.
 
-As the company’s losses got worse, we could no longer pay salaries properly. We tried everything to find money, including borrowing. Under extreme pressure, Mr. Gong started tightening attendance rules, cutting benefits, pushing meaningless overtime, and even monitoring employees’ work. Weekly reports became daily reports, then hourly reports. The team was being disgusted by one new control tactic after another.
+After it closed, I thought first of the five or six years I had given it. How could I forget the days and nights spent rushing to finish projects? The figures came later. I had brought my deskmate into the company. He might have had a different future if he had stayed at ByteDance. I had imagined all of us celebrating together. That was not what happened.
 
-I knew the team breaking apart was only a matter of time. I strongly opposed these performative management methods, but one sentence shut me down:
+After the closure, I could not find the courage to apologize to him. I could not explain how bad I felt. The colleagues who had worked beside me might remember the moments when we cheered after solving a difficult problem, the nights when we were too excited to sleep, and the promises I had made in meetings.
 
-> “I put in the most money. I make the decisions.”
+I still feel guilty.
 
-By September, the atmosphere was so bad that nobody wanted to come to work anymore. Then people resigned together, and that was the end of the game.
+To them, I want to say, “I’m so sorry,” even if they may never see this.
 
-The company collapsed. Leave aside the money for a moment. I had given five or six years of my life to it. How could I forget all those days and nights spent rushing projects? On top of that, I had dragged my deskmate into this mess. If he had stayed at ByteDance, maybe he would have had a much better future.
+## My Body Stopped First
 
-I used to imagine all of us celebrating success together one day, drinking and laughing. Instead, everything went the other way.
+My health did not recover when the company ended.
 
-After the company shut down, I did not even have the courage to apologize to him. I felt awful inside, and I had no way to explain it to anyone. When I think about all those teammates who fought alongside me, I remember the times we cheered over difficult breakthroughs, the nights we were so excited we could not sleep, the promises I made, and the grand words I spoke in meetings.
+One night, I suddenly told Ruohan that I might not make it. I began to speak incoherently and talk about what should happen after I died. She cried and woke our child. We were frightened. It took a long time for the house to grow quiet again.
 
-I still feel deeply guilty.
+Over the following months, I went from one hospital to another in Nanjing, queuing for scans, MRIs, and blood tests. I felt as if I had lost the thread of myself. A dark fog seemed to cover the world around me.
 
-To them, I just want to say:
+The tests found a few minor problems, but nothing explained everything I felt. I remained convinced that something had been missed. Each day became a cycle of registering, waiting, getting checked, waiting for results, and asking another doctor. I would rule out one possibility and look for the next. I searched online for symptoms like mine, telling myself I was all right, then doubting it again.
 
-> I’m so sorry.
+Years of programming had also left me with persistent back pain.
 
-Even though they may never see this.
+In the worst of my panic, I tried different treatments. My family even took me to seek help from folk healers. Looking back, those were attempts born of helplessness, not reliable solutions.
 
-### When My Body Broke Down
+I knew this could not go on. Still, I lay awake night after night, with no energy left.
 
-Starting in June, because of severe conflicts with Mr. Gong over how the company should be managed, and because my own management decisions were being overridden harshly, my body began to react.
+According to the records my partners and I had at the time, the losses on the software-company project exceeded RMB 20 million. That figure is a personal estimate and still needs financial records for verification. At my lowest, I considered selling the house in Ruohan’s hometown. I did not borrow from relatives. I could not bring myself to ask, and I was afraid of passing on a burden I might not be able to repay. The house was eventually sold.
 
-My stomach started feeling bad. Later I developed erosive gastritis that never really healed. Then came insomnia. Then the stomach problems got worse. Then I got COVID. After that, it felt like every possible illness was landing on me at once. My vision became blurry. I lost my appetite. Long-term insomnia plus wandering pain throughout my body made me feel like I was falling apart.
-
-One night, I suddenly told Ruohan that I thought I might not make it. Then I started talking nonsense and even began trying to explain what should happen after I died. She cried loudly enough to wake our sleeping child. I still remember the two of them crying for a long time, impossible to calm down.
-
-In the following months, I went from one hospital in Nanjing to another. Waiting in lines, doing scans, MRIs, blood tests. I felt like a shell of myself. My whole world was wrapped in a layer of black fog.
-
-The tests found a few minor problems, but doctors kept telling me with certainty that I was basically fine. I could not believe them. I was convinced that something serious had not been found yet. So every day became the same cycle: register, wait, get checked, wait for results, ask another doctor, rule out one disease, then look for the next one. I kept searching websites for symptoms like mine, telling myself I was okay and then doubting myself again.
-
-Years of programming had also left me with persistent lower-back problems. That experience reminded me that the body is not an unlimited asset. Recurring symptoms deserve professional assessment and earlier care in daily work.
-
-When people get desperate, they try everything. During that period, I visited famous traditional Chinese doctors, and my family even took me to pray and ask folk spiritual healers for help.
-
-I knew this was not a real solution, but I still could not sleep night after night. I had no energy left at all.
-
-The losses from our software company project alone were more than RMB 20 million. The hot-spring resort project added an estimated loss of approximately RMB 30 million, with club-project losses separate. These figures are personal estimates and require financial records for verification. The pressure was enormous. At the hardest point, I even considered selling Ruohan’s family home. I never borrowed a single cent from relatives. I simply could not bring myself to ask.
-
-I know that once certain words are spoken, relationships can change. Before borrowing money, be honest about repayment ability, relationship cost, and an exit plan; do not transfer an impossible burden to someone else.
-
-I even considered selling the car I had bought just over a year earlier, but my family stopped me. The house was already gone. If I sold the car too, it would directly affect daily life, especially with a child going to school, and it would not even recover that much money anyway.
+I also considered selling the car I had bought just over a year earlier, but my family talked me out of it. Our child was starting school, and the car mattered to daily life. Selling it would not have brought back much money.
 
 ![My former Dream Car](../../../assets/bmw.webp)
 
-### After Going Back Home
+## After Coming Home
 
-At the end of March 2023, I transferred away my last small food business. By the end of June, I packed everything up and returned to my hometown.
+At the end of March 2023, I transferred away my last small food shop. At the end of June, I packed up and returned to my hometown.
 
-Leaving a city I had lived in for more than ten years, with my three-year-old son beside me, was painful in a quiet way.
+Leaving the city where I had spent more than ten years with my three-year-old son made me sad.
 
-As my physical discomfort kept getting worse, I became quieter and quieter. First I stopped wanting to go outside. Then I stopped wanting to talk. Eventually I did not even want to eat.
+As my health worsened, I grew silent. First, I stopped wanting to go out. Then I stopped wanting to talk. Eventually, I did not even want to eat.
 
-If my mom had not messaged me every day telling me to come eat, I probably would have skipped meals entirely.
+I hated that version of myself. I felt helpless, as if I were caught in a whirlpool with no way out.
 
-I was nearly thirty, yet I still needed my mother to remind me to eat. It embarrassed me, but it also forced me to admit that I needed help.
+Doing nothing for a long time was unbearable too. One day I put my desktop computer back together and began playing *League of Legends*. I played day and night until even the game bored me. Since I could not sleep, I let myself keep sinking.
 
-I hated that version of myself too. But I felt powerless, like I was trapped in the center of a whirlpool. No matter how hard I struggled, I could not climb out.
+### When the Days Lost Their Shape
 
-Doing nothing for a long time is also unbearable. One day I reassembled my desktop computer and started playing *League of Legends*. I played day and night, until even I felt bored by it. But since I could not sleep anyway, I just let myself keep spiraling.
+I became absorbed in the game. My nights and days turned over, and I earned nothing. The difference from the life I had known was stark. We were living on money from a house sale and sharing a home with my parents. I still had not begun to act again. Ruohan was under great strain too. She asked how long we were going to live this way.
 
-### A Life That Felt Hopeless
+I shouted, “What do you want me to do?”
 
-I lost control of my gaming. My days and nights flipped upside down, and I earned nothing. The contrast with my old modest but decent life was brutal.
+I was lost. I did not know what to do.
 
-When you are living off money from selling a house, sharing daily life with parents, and showing no sign of moving forward, disappointment naturally builds. She also carried great pressure and asked how long this life would continue.
+The software company was gone, and it felt as if my life as a programmer had ended with it. I left chat groups, shut down GitHub, muted some contacts, and stopped visiting websites I had once opened every day.
 
-I shouted back at her, “What do you want me to do?”
+During the startup years, I also fell out with my closest friend, Lele, over money. My stubbornness broke a friendship that had lasted for years. We did not speak for a long time. I had lost a great deal.
 
-The truth is, I really was lost. I had no idea what to do.
+More than once, I asked myself, “Why did I fight so hard to keep going?”
 
-The software company was gone, and with it, my life as a programmer seemed to end too. I silently left many chat groups, closed GitHub, muted some contacts, and stopped visiting websites I used to browse every single day.
+Would another choice have changed the ending? If I had worked harder at a turning point, would the result have been better? If I had begun earlier or later? If only I had…
 
-During the startup years, I even fell out with my best friend, Lele, over money. So many years of friendship collapsed because of my stubbornness. We barely spoke after that. I lost a lot.
+Years later, I still cannot answer those questions. We spent a great deal of time building an intelligent question-answering bot without creating a usable data foundation. After ChatGPT appeared, I wondered whether the project would have gone differently if we had started then. The past did not leave an answer. I cannot treat an unrealised possibility as a settled conclusion. I have written separately about project decisions and business retrospectives in [Entrepreneurship](entrepreneurship.md).
 
-More than once, I asked myself:
+### Our Son’s Birthday
 
-> Why did I fight so hard to keep this going?
+This was a different hot-pot meal from the one in the prologue, when my bank card was frozen and I could not pay. Another dinner I remember took place on our son's birthday.
 
-Would things have ended differently if I had made other choices? If I had worked even harder at certain turning points, would it have helped? If I had started earlier or later, would it have gone differently? If only I had...
+If you ask what it felt like to watch the company fail, I used to say that falling once while young was no great thing, only another episode in life. That was bravado. The truth was simpler: it hurt.
 
-Looking back, building industry software really cannot be done through passion and a few seemingly clever ideas alone. Every founder believes he understands the user, believes his product solves a real pain point, and believes growth will eventually explode.
+On our son's birthday, Ruohan suggested that we go out for hotpot that evening. I hesitated for a long time, then said, “There’s no need. We can get a small cake and celebrate at home.” She had not expected that answer. She fell quiet and tried to hide her disappointment. I realised that even going out for dinner had become something I weighed as a luxury, though this was a day that deserved to be celebrated. I had never imagined I would reach this point.
 
-But success depends on many things outside your control: timing, conditions, luck.
+That night, we still went to Haidilao, but ordered almost nothing. The staff sang the birthday song. When they reached the line about saying goodbye to all your troubles, I could no longer hold myself together. It could not be that easy. Ruohan and our child were carrying the pressure my decisions had brought into our lives. My own hardship could not cancel their hurt.
 
-For example, we spent huge effort building an “intelligent Q&A bot.” If we had done that after ChatGPT arrived, it would have been an entirely different story. But in real life, you do not get to wait for a world-changing product to arrive exactly when your own company needs it.
+### Finding the Ordinary Again
 
-### Reflection
+Much later, I put the computer back together, opened a small file, and returned to GitHub. None of those actions repaired what had happened or proved that I had recovered. They were a few signs that I was beginning to touch ordinary life again.
 
-If you ask me what it feels like to watch a company fail after building it with that much money and effort, I can only say this:
-
-Falling hard while you are still young is not necessarily the worst thing. It may be only one episode in life.
-
-That is the tough version of the answer. The honest version is simpler: it hurt deeply.
-
-I still clearly remember my son’s birthday. Early that morning, Ruohan said, “Let’s have hotpot tonight.” I hesitated for a long time and finally said, “There’s no need. Let’s just buy a small cake and celebrate at home.”
-
-That answer was obviously not what she expected. She went quiet and tried hard to hide her disappointment. At some point, even going out for a real meal had become something I treated as a luxury. And this was not just any day. It was supposed to be worth celebrating. I had never imagined I would reach that point.
-
-I had never imagined I would end up in such a state. That kind of sadness is probably understood only by people who have truly fallen low.
-
-That night we still went to Haidilao, but we barely ordered anything. When the staff sang the birthday song and got to the line about “saying goodbye to all your troubles,” I completely broke down inside.
-
-If only it were that easy.
-
-When family members carry pain because of your decisions, your own suffering does not cancel the guilt. A tiny, ordinary moment can shatter the armour you built for yourself, and sadness and frustration rush back at once.
-
-### Learning to Accept Ordinary Days
-
-Over time, I began to understand that life can return to ordinary days. Taking gains and losses less heavily means acknowledging what was lost, carrying the responsibilities that belong to me, and refusing to let one result define an entire life. My mother messaging me to eat, rebuilding my computer, opening a small file, and eventually returning to GitHub were not dramatic acts. They helped me find my way back to daily life.
-
-I learned to focus on getting through today, doing one small thing when I had the strength, and asking for help when I did not. Courage changed too. It no longer meant certainty that I would win next time; it meant being willing to begin again one step at a time while the outcome was unknown.
-
-If you are facing a setback now, remember that life is a long road, and one loss cannot decide the whole story. Resilience does not have to mean pushing until you break. Caring for your health, admitting you need help, and choosing the next step are also ways of moving forward. If all you can manage today is a short stretch, you have still travelled that stretch.
-
-## Still Here, Still Learning
-
-A lot of people have asked how I am doing now. I’m still here, and I’m doing well.
-
-One more thing: this article mainly records my conflict with my partner Mr. Gong (a pseudonym) during the company’s final period, so it can make him look like a single opposing figure. That is my perspective, not a complete judgment of him; he has many admirable qualities. Public writing should leave other people room not to be defined entirely by my version.
-
-## Back at the Desk
-
-Later, as Chairman of China Ciyuan Cloud Computing Co., Ltd., I was invited by Alibaba in Hangzhou to visit and study at Alibaba Cloud's Hangzhou headquarters.
-
-![Visiting Alibaba Cloud Hangzhou headquarters](../../../assets/aliyun-hangzhou-2026-06-16-1.webp)
-
-This visit made me more willing to believe that AI should not remain only as a concept or a tool held by a small group. I hope it can enter real industries, land, and ordinary lives only after permission, responsibility, and real-world verification are in place.
-
-![Learning about the Qwen large language model](../../../assets/aliyun-hangzhou-2026-06-16-2.jpg)
-
-Going forward, I hope to keep exploring practical ways for AI to empower agriculture, forestry, animal husbandry, fisheries, and other parts of the real economy. In particular, I plan to provide free AI training for rural cooperatives, so that more ordinary people can understand AI, use AI, improve production efficiency, and discover new ways to grow their businesses.
-
-Seeking benefits for ordinary people and doing practical work should not be only a slogan. After going through the lowest points of my life, I increasingly believe that turning the ability to stand up again into something useful for others is one of the most grounded reasons to keep moving forward.
+At the time, I could not make a judgment about my whole life. I could only see whether I could eat, sleep, see a doctor, and admit that I needed help that day. Many things still have no complete answer.
 
 ## Closing: Starting Again Is Not a Triumph
 
-I do not want to write 2026 as a victory over 2022. A visit, a title, and a direction begun again cannot repay the costs of the past or prove that the future has arrived. They show only that I can sit at the table again, face a problem, and let reality answer it.
+People ask how I am doing now. I say, “I’m still here, and I’m all right.” The words are true, but they speak only for this moment. They cannot settle relationships that have not healed or testify for plans that have not come to pass.
 
-Starting again is not becoming the person who believed he could solve everything. It is living with another kind of memory: companies can collapse, the body keeps accounts, choices can injure relationships, and a family's silence is not erased by later success. Knowing this, I still want to work, but no longer want to wager everyone's tomorrow on my own certainty.
-
-There is no triumph or complete reconciliation at the end of this story. I am still learning how to carry responsibility, make repairs, and keep new work from repeating old harm. Perhaps beginning again means only seeing the cost earlier, asking for help sooner, and leaving a way back for myself and others when stopping becomes necessary.
+This account has no triumphant or fully reconciled ending. The company closed, relationships were hurt, and my family stayed with me through a stretch I could not walk through alone. For a long time, my mother's daily “Come eat” gave me one ordinary thing to do next.

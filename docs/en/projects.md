@@ -1,7 +1,7 @@
 ---
 title: Author Projects and Real-world Practice
 description: A central disclosure of products, companies, and field work involving the author, including relationship, purpose, date, and non-sponsorship status.
-updated: 2026-09-01
+updated: 2026-12-14
 ---
 
 # Author Projects and Real-world Practice
@@ -59,6 +59,8 @@ The links point to public WeChat pages and were checked on 24 August 2026; platf
 On 16 June 2026, the author visited Alibaba Cloud's Hangzhou headquarters as a company representative and recorded plans to explore AI in agriculture and other physical industries, including free community training. This is a direction and personal commitment, not an Alibaba Cloud endorsement or evidence of completed outcomes.
 
 ![Visit to Alibaba Cloud headquarters](../assets/aliyun-hangzhou-2026-06-16-1.webp)
+
+![The author learning about the Qwen model at Alibaba Cloud Hangzhou on 16 June 2026](../assets/aliyun-hangzhou-2026-06-16-2.jpg)
 
 ## Recommendation Policy
 

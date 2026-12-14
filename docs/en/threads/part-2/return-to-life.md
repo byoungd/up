@@ -1,18 +1,16 @@
 ---
 title: "Part I: Return to Life"
 description: Put failure, the body, relationships, work, and choice back inside one life, then find a way forward through facts, responsibility, care, and shared burdens.
-updated: 2026-11-23
+updated: 2026-12-14
 ---
 
 # Part I: Return to Life
 
-Learning more does not automatically make life easier.
+Learning more does not automatically make a person better at living. Knowledge, tools, and ability widen the range of action, and they widen the effects of a choice. When health, money, relationships, or work lose order, the first questions are concrete: what is known, what must I take responsibility for, what needs to stop, and whom can I ask for help?
 
-You will still make bad decisions, overestimate a venture, mistake silence for agreement in a relationship, and demand proof from yourself while the body is asking to be heard. Ability widens the range of action, but it also widens the effects of a choice. Without boundaries and responsibility, moving faster may only delay the moment when a cost becomes visible.
+This part begins with one personal account, then gradually turns from the author's experience toward the reader's own circumstances. First, see how events unfolded. Then read chapters on the body and recovery, narrative and evidence, decisions, and relationships. Each chapter takes up a different question. The author's conclusions need not become the reader's.
 
-This part begins with one concrete fall. The company failed, the body stopped cooperating, and relationships and self-respect fell together; what followed was a string of small, undignified tasks: going home, seeing a doctor, apologising, eating, sleeping. There is no curve that only rises. It is more like returning to a room you once left in a hurry, switching on the light, and seeing the unsettled accounts on the table, the people who waited near the door, and the self who kept wanting to escape somewhere farther away.
-
-This part comes first because recovery is not a prelude to learning. It is the ground learning stands on. A person who cannot get through today is in no position to sit down with a vocabulary list. Catch yourself first; then talk about method.
+Recovery makes learning possible and deserves its own attention. Catch yourself first, then consider method.
 
 ## Questions for This Part
 
@@ -52,6 +50,6 @@ When care or a shared burden is involved, also leave one arrangement both people
 
 ## Into the Chapters
 
-We cannot go back and choose again for the person we were. We can decide how to understand him today.
+The past cannot be chosen again. Today, we can still decide how to understand the person we were.
 
 Do not rush to look for the lesson. Let the story land with its original weight. Listen for the ambition, the silence, the pain, and the wishes that have not disappeared.

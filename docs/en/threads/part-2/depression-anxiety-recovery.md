@@ -1,99 +1,85 @@
 ---
-title: "I Am Still Here: Coming Through Depression, Anxiety, and the Dark"
-description: "Han Xiankai's personal account of depression, anxiety, an early unsafe attempt to stop psychiatric medication, and the slow work of returning to life with support."
-updated: 2026-10-03
+title: "I Am Still Here: Depression, Anxiety, and Asking for Help"
+description: A personal account of depression, anxiety, stopping medication without enough support, and slowly accepting help.
+updated: 2026-12-14
 ---
 
-# I Am Still Here: Coming Through Depression, Anxiety, and the Dark
+# I Am Still Here: Depression, Anxiety, and Asking for Help
 
-> Content note: this chapter mentions depression and anxiety, insomnia, prolonged stress, loss of function, and my early attempt to stop psychiatric medication abruptly without enough professional support. It is a personal account, not medical, mental-health, or crisis advice. If you are in immediate danger, or may hurt yourself or someone else, do not stay alone. Contact someone you trust, local emergency or hospital services, and qualified professional support.
+> Content note. This chapter mentions depression and anxiety, insomnia, prolonged stress, loss of function, and my early decision to stop psychiatric medication without enough professional support. It records personal experience. For medical, mental-health, or crisis concerns, contact qualified professionals. If you are in immediate danger, or may hurt yourself or someone else, do not stay alone. Contact someone you trust and local emergency or hospital services now.
 
 ## Narrative Boundary
 
-I place this chapter after [My Story](my-story.md) because the previous chapter records what happened, while this one records how those events entered my body, emotions, and relationships. It remains my perspective, not a complete judgment of anyone involved. Details about my family, partner, child, and friends are limited to what is needed to understand my experience.
+I place this chapter after [My Story](my-story.md) to write about depression, anxiety, and asking for help within the same period. The previous chapter holds the account of the company, my health, and my return home. This remains my perspective, not a complete judgment of anyone involved. Details about my family, partner, child, and friends appear only when needed to understand my experience.
 
-I am not a clinician, and I do not diagnose myself or anyone reading this from a memory. This chapter does not provide medication names, doses, taper schedules, replacement treatments, or crisis assessments. Starting, adjusting, reducing, or stopping medication should be evaluated with the prescribing doctor or another qualified professional. A personal account can help us begin a conversation; it cannot replace professional judgment.
+I am not a clinician, and I do not diagnose myself or anyone reading this from a memory. This chapter does not provide medication names, doses, taper schedules, replacement treatments, or crisis assessments. Starting, adjusting, reducing, or stopping medication should be evaluated with the prescribing doctor or another qualified professional. A personal account can help someone begin a conversation. Medical decisions require professional judgment.
 
 ## The Dark Fog Was Not Solved by “Thinking Positive”
 
-Before the company failed, I believed every problem could be solved with longer hours. If a project broke, I revised it again. If cash flow broke, I found another path. If the team was about to dissolve, I told another story about the future. I treated persistence as a moral quality and stopping as betrayal.
+As the company moved toward failure, I believed every problem could be solved with longer hours. If a project broke, I revised it again. If cash flow broke, I found another path. If the team was about to dissolve, I told another story about the future. I treated persistence as a moral quality and stopping as betrayal.
 
-In 2022, sales fell, and the problems in our architecture, product, and cash flow surfaced together. Conflict over management made the office feel like a room that kept tightening. In June, my stomach began to fail, followed by erosive gastritis, insomnia, blurred vision, loss of appetite, and pain that moved through my body. My body kept sending signals; I translated them into one sentence: I was simply not strong enough.
+In 2022, falling sales, problems with the product and cash flow, and conflict over management arrived together. My stomach began to hurt, followed by insomnia, blurred vision, loss of appetite, and pain that moved through my body. I was later diagnosed with erosive gastritis. I kept interpreting these signals as proof that I was not strong enough. Some nights I worried that I might not make it. Ruohan and our child were once woken by my condition. I describe that night in [My Story](my-story.md).
 
-One night I told my partner, “I may not make it.” I began speaking chaotically and trying to arrange what should happen after me. She cried, and our child woke up. There was no cinematic turn that night. There was only a family woken by fear, waiting for me to become quiet again.
-
-For the next several months I queued at hospitals, had scans and blood tests, waited for results, and asked doctors to interpret them. Doctors repeatedly said they had not found a severe illness that explained everything I felt, but my body did not believe them. I searched symptoms online, told myself I was fine, and kept looking for the answer that had not yet been found. Anxiety enlarged every signal and translated every “nothing serious found” into “they have not found it yet.”
-
-Depression drained colour from ordinary life. It was not crying every day. It was needing to cross a thick layer of air before eating, leaving the house, or replying to a message. I stopped wanting to talk or meet people. I stopped opening GitHub. Even the work I knew best began to look like someone else’s life. I knew what I should do, but I could not find the strength to turn “should” into movement.
+For the next few months, I queued at hospitals, had tests, waited for results, and asked doctors to explain them. I could not accept that no test had found an illness serious enough to explain everything I felt. I searched symptoms, told myself I was fine, and kept looking for the answer that might have been missed. Anxiety enlarged each small signal and translated each test into “they have not found it yet.” Depression made eating, going out, replying to messages, and opening GitHub feel difficult. I knew what I should do but could not find the strength to turn “should” into movement. The fuller account appears in [My Story](my-story.md).
 
 ## I Mistook Stopping Medication for Taking Back Control
 
-Early in that period, I experienced depression and anxiety, and I once forced myself to stop psychiatric medication abruptly without enough professional support. I thought stopping was a way to take back dignity and control: if I could endure it through willpower, I could prove that I had not been defeated and did not need help.
+Earlier, I experienced depression and anxiety. I once stopped psychiatric medication abruptly, without enough professional support. I thought stopping would restore my dignity and control. I told myself that if I could endure it through willpower, I could prove I had not been defeated and did not need help.
 
-Looking back, it was not courage. It was a dangerous decision made by someone whose judgment had already been narrowed by fear and shame. Stopping did not remove the problem from my life. It removed a form of support before I had built another one. My body and emotions became harder to read, and I confused “I am no longer taking it” with “the cause has been solved.”
+Looking back, it was a dangerous decision made by someone whose judgment had narrowed under fear and shame. Stopping did not remove the problem from my life. It interrupted a form of treatment that a professional could have helped me assess. My body and emotions became harder to read. I mistook “I am no longer taking it” for “the cause has been solved.”
 
-I do not present this as a model for stopping medication, and I do not present medication as the answer for everyone. It shows something more specific: in darkness, it is easy to turn a complex medical decision into a moral test. If I can endure more, I must be stronger. If I need treatment, I must be defective. That false choice can keep hurting people.
+This account records the decision I made and how I felt at the time. Whether medication is suitable for a particular person requires professional assessment. In the dark, it is easy to turn a complex medical decision into a moral test. Enduring more begins to look like proof of strength. Needing treatment begins to look like failure. That judgment makes it harder to ask for help.
 
-If you are considering starting, changing, reducing, or stopping psychiatric medication, bring your fears, questions, and side effects to the prescribing doctor or another qualified professional. Do not derive your plan from my story, and do not stop abruptly without support. I do not include a drug name, dose, or schedule because those details should not be copied from a personal narrative.
+If you are considering starting, changing, reducing, or stopping psychiatric medication, bring your questions, fears, and side effects to the prescribing doctor or another qualified professional. Do not derive a treatment plan from my experience, and do not stop abruptly without professional support. I include no drug names, doses, or steps because they should not be copied from a personal account.
 
 ## There Was No Morning When I Simply “Figured It Out”
 
-In 2023, I transferred my last restaurant and returned to my hometown with my three-year-old son. Leaving the city where I had spent more than a decade should have been a new beginning. At the time, it was mostly an escape from days I could no longer carry.
-
-At home, I became quiet. My mother sent a daily WeChat reminder telling me to eat. Without those messages, I might not have eaten regularly at all. Almost thirty years old and still waiting for my mother to remind me to eat: I felt ashamed, but I also could no longer pretend I was merely tired. I needed help.
-
-I rebuilt my desktop and played games through the night. At first, the game was a room I could hide inside. Later, even that room became dull. Day and night lost their boundaries. I earned nothing, argued with my partner about the future, and fell out with a close friend over money. I left group chats, shut down GitHub, blocked contacts, and slowly deleted myself from the world I had known.
-
-On my son’s birthday, my partner asked whether we should go out for hotpot. I hesitated and said we could buy a small cake and stay home. We went to Haidilao after all, but ordered very little. When the staff sang a birthday song about saying goodbye to every trouble, I suddenly could not hold myself together. Troubles do not leave that easily. The hurt my family carried because of my choices did not disappear just because I was suffering too.
-
-It was not a polished awakening. It was a mirror. I saw that I had reduced “being alive” to not disappointing anyone, while failing to care for myself or face the effects my choices had on other people.
+Looking back, I cannot point to one morning and say that I woke up having figured it out. The physical and emotional strain lasted. Fear and shame narrowed my judgment. The changes that came later were small. I describe the days themselves in [My Story](my-story.md). They did not prove I had recovered or undo the losses.
 
 ## I Did Not Come Through Alone
 
-I did not leave the dark through one decision. The first change was to stop treating help as a verdict on my character. I began to admit that some problems required medical assessment, some nights required family nearby, some promises had to pause, and some relationships needed an apology instead of another explanation.
+Recovery did not happen through one decision. My family stayed with me through hospital visits, a life out of order, and questions that had no quick answers. Admitting that I needed help meant I no longer had to treat every request for support as a verdict on my character. No one person could complete my recovery, and the people close to me should not have to become my therapist or rescuer.
 
-Asking for help did not turn someone into my therapist or rescuer. I learned to say specific things: “Please remind me to eat.” “Please come with me to the hospital.” “I am not doing well today and may reply slowly.” “I cannot promise this now; I will give you a clear time after my review.” Specific requests told people how to come closer while allowing me to keep a say in what help looked like.
+I later learned to separate fact, interpretation, and responsibility. The company’s failure was a fact. The impact on colleagues was a responsibility. “My whole life is ruined” was a verdict delivered by shame. My body had changed in ways I could not explain and needed professional assessment. “I only need to endure a little longer” was my interpretation at the time. Separating them helped me see what I could carry, what support I needed, and what I still did not know.
 
-The companion chapter [Recovery: Catch Yourself Before You Push Forward](recovery.md) describes a fuller framework: confirm safety, reduce the load, then rebuild through brief, reversible tasks. For me, the key was not filling each day with a perfect plan. It was stopping further damage: eat and sleep first, pause high-risk decisions, keep necessary contact, and shrink “repair my life today” into “complete one action that will not harm tomorrow.”
-
-I also learned to separate responsibility. The company failure was a fact. The losses and the impact on colleagues were responsibilities. “My whole life is ruined” was a sentence produced by shame. My physical collapse was real and deserved professional assessment. “I only need to endure a little longer” was an old fantasy. Separating facts, interpretations, and responsibility gave life boundaries I could work with again.
+I put practical steps for safety, specific requests for help, and a gradual return to work in [Recovery: Catch Yourself Before You Push Forward](recovery.md). This chapter keeps to personal experience. It is not a treatment plan to copy.
 
 ## What “Coming Through” Means to Me Now
 
-I no longer define coming through as never feeling depressed or anxious again. I also do not turn one visit, one title, or one new project into a victory over the past. Those things only show that I have enough strength to sit at the table again and let reality answer a question.
+The return of depression or anxiety is no longer my only measure of recovery. I do not turn a new job or a visit into victory over the past either. At most, they show that I have enough strength to return to the table and let reality answer a question.
 
-For me, coming through means quieter abilities:
+For me, change has been quiet and has taken the form of small daily acts.
 
 - noticing changes in sleep, appetite, pain, and attention earlier;
 - refusing to use abrupt medication cessation as proof of independence;
-- telling one trustworthy person before silence becomes a crisis;
-- accepting professional support while stating clearly what family and friends can and cannot do;
-- carrying responsibility without using it to punish myself;
-- returning to safety or reduced load when my state worsens instead of filling the schedule again;
-- shrinking work into a real deliverable that leaves room for tomorrow.
+- telling someone trustworthy before silence pushes a problem toward crisis;
+- accepting professional support while making clear what family and friends can and cannot do;
+- taking responsibility without using it to punish myself;
+- reducing the load when my state worsens and leaving room for tomorrow.
 
-None of this is spectacular. It gives me choices again. The dark did not reveal a nobler personality. It exposed how I had confused endurance with health, productivity with worth, and hiding with strength. Recovery has been the slower work of separating those things and learning how to stay with myself.
+These changes are quiet, and they give me more choices. The dark did not make me nobler. It showed me how I had confused endurance with health, productivity with worth, and hiding with strength. I began, slowly, to separate them.
 
 ## To the Person Still in the Dark
 
-If you recognise yourself here, you do not need to prove that your pain is serious enough before asking for help. You can say, “I cannot function normally,” “I am frightened by my thoughts,” or “I should not be alone right now.” If you cannot explain more, send those words to someone trustworthy and ask them to help you contact appropriate professional support.
+If you recognise yourself here, you do not need to prove your pain is serious enough before asking for help. You can tell someone you trust, “I cannot function normally lately,” “I am frightened by my thoughts,” or “I should not be alone right now.” Ask them to help you contact appropriate professional support.
 
-Please do not copy my early decision to stop medication abruptly, and do not use my experience to decide your treatment. Medication, therapy, medical care, and crisis support need qualified professionals who can consider your situation. If you have a specific plan to hurt yourself or someone else, move away from objects that could cause harm, do not stay alone, and contact someone nearby, local emergency services, or a crisis service now.
+Please do not copy my early decision to stop medication abruptly, and do not use my experience to decide your treatment. Medication, therapy, medical care, and crisis support require qualified professionals who can consider your situation. If you have a specific plan to hurt yourself or someone else, move away from objects that could cause harm, do not stay alone, and contact someone nearby, local emergency services, or a crisis service now.
 
-The next action can be very small: drink water, eat, open a window, send one message, schedule an assessment, or reduce today’s necessary tasks to one. Small does not mean unimportant. Small means it has a chance to happen.
+The next action can be small. Drink water, eat, open a window, send a message, schedule an assessment, or reduce today’s necessary tasks to one. Small does not mean unimportant. Small means it has a chance to happen.
 
 ## Sources and Boundaries
 
-- [Recovery: Catch Yourself Before You Push Forward](recovery.md): a practical framework for safety, reduced load, specific help, and a gradual return to work.
+- [NICE guideline NG222 on depression in adults](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication) recommends discussing antidepressant discontinuation with the prescriber and reducing the dose in stages as appropriate. This UK adult guideline does not apply to every psychiatric medicine or location.
+- [Recovery: Catch Yourself Before You Push Forward](recovery.md): practical steps for safety, reducing the load, asking for help, and gradually returning to work.
 - [Narrative and Evidence: Do Not Turn Experience into Fate](narrative-and-evidence.md): separate facts, interpretations, responsibility, and what remains unknown.
-- This chapter does not provide diagnosis, medication plans, tapering instructions, or local crisis-line numbers. Contact qualified professionals and emergency services available where you live.
+- This chapter provides no diagnosis, medication plan, stopping instructions, or local crisis-line number. Contact qualified professionals and emergency services where you live.
 
 ## Closing: I Am Still Here
 
-I used to think coming through the dark meant returning to the person who could solve everything. I no longer want to return there. I can carry the failures, debts, bodily memories, and evidence of being helped, and keep living.
+I used to think coming through the dark meant returning to the person who could solve everything. Life now asks something different of me. I can keep living with the failures, debts, physical memories, and evidence that others helped me.
 
-I did not come through in one moment. I learned, across ordinary days, not to hand myself over to the dark alone: ask for help when needed, take responsibility for what I can carry, state clearly what I cannot, and leave tomorrow for tomorrow when today allows only one step.
+Recovery did not arrive in a single moment. Across ordinary days, I learned to ask for help when I need it, carry what I can, and say clearly what I cannot. Today I take one step, then another tomorrow.
 
-My name is Han Xiankai. I have experienced depression, anxiety, insomnia, shame, and helplessness. I have also made a decision that exposed me to more risk than I understood. I am not a more perfect person because of this. I am still learning to care for myself, repair relationships, work honestly, and return the fact of being alive to my own hands.
+My name is Han Xiankai. I have experienced depression, anxiety, insomnia, shame, and helplessness, and I have made decisions that put me at risk. I am still learning to care for myself, repair relationships, and work with care. I am still learning how to live.
 
-I am still here. This is not a triumph. It is continuation.
+I am still here, still learning how to live.

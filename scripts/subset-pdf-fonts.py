@@ -22,7 +22,7 @@ OUTPUTS = {
 }
 EXTRA_TEXT = (
     "人生进阶指南 一个普通人的失败 恢复与重新学习 韩先凯 目录 Still Here 第一版 1.1.0 "
-    "https://byoungd.github.io/up/ CC BY-NC 4.0 2026-09-01 • "
+    "身体垮掉 https://byoungd.github.io/up/ CC BY-NC 4.0 2026-09-01 • "
 )
 # Punctuation that appears in either edition but not necessarily in the Chinese
 # EPUB: typographic quotes and dashes, the ASCII punctuation set, and CJK marks.

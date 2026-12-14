@@ -25,7 +25,7 @@
 
 - [Part I Introduction: Return to Life](threads/part-2/return-to-life.md)
 - [My Story](threads/part-2/my-story.md)
-- [I Am Still Here: Coming Through Depression, Anxiety, and the Dark](threads/part-2/depression-anxiety-recovery.md)
+- [I Am Still Here: Depression, Anxiety, and Asking for Help](threads/part-2/depression-anxiety-recovery.md)
 - [Recovery: Catch Yourself Before You Push Forward](threads/part-2/recovery.md)
 - [Narrative and Evidence: Do Not Turn Experience into Fate](threads/part-2/narrative-and-evidence.md)
 - [Echoes: Do Not Romanticise Avoidance](threads/part-2/x-misc.md)
@@ -33,7 +33,7 @@
 - [Communication: Let Each Other Be Heard](threads/part-2/communication.md)
 - [Relationships: Becoming an Adult in Connection](threads/part-2/relationships.md)
 - [Care: Finding Strength in the People We Love](threads/part-2/care-and-carry-on.md)
-- [Entrepreneurship: From Ambition to Purpose](threads/part-2/entrepreneurship.md)
+- [Entrepreneurship: The Limits of Ambition](threads/part-2/entrepreneurship.md)
 
 ## Part II: Learning Again, Opening Input
 
