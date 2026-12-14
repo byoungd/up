@@ -25,7 +25,7 @@
 
 - [第一部导语：把自己放回生活](threads/part-2/return-to-life.md)
 - [我的故事](threads/part-2/my-story.md)
-- [我还在这里：从抑郁焦虑的黑暗中走出来](threads/part-2/depression-anxiety-recovery.md)
+- [我还在这里：抑郁、焦虑与求助](threads/part-2/depression-anxiety-recovery.md)
 - [恢复篇：先把自己接住](threads/part-2/recovery.md)
 - [叙事与证据篇：不把经历写成命运](threads/part-2/narrative-and-evidence.md)
 - [回声篇：不要把逃避写成浪漫](threads/part-2/x-misc.md)
@@ -33,7 +33,7 @@
 - [沟通篇：让彼此被听见](threads/part-2/communication.md)
 - [关系篇：在关系中成为成年人](threads/part-2/relationships.md)
 - [珍惜篇：从爱与牵挂中获得力量](threads/part-2/care-and-carry-on.md)
-- [创业篇：从野心到使命](threads/part-2/entrepreneurship.md)
+- [创业篇：野心的边界](threads/part-2/entrepreneurship.md)
 
 ## 第二部：重新学习，打开输入
 

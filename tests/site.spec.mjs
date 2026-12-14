@@ -1136,7 +1136,7 @@ test("legacy English story route redirects to the aligned Part II path", async (
     /\/up\/en\/threads\/part-2\/my-story\?from=legacy#narrative-boundary$/,
   );
   await expect(
-    page.getByRole("heading", { level: 1, name: "My Story: Failure, Recovery, and Starting Again" }),
+    page.getByRole("heading", { level: 1, name: "My Story: After Coming Home" }),
   ).toBeVisible();
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",

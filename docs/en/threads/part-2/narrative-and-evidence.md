@@ -1,7 +1,7 @@
 ---
 title: "Narrative and Evidence: Do Not Turn Experience into Fate"
 description: Build boundaries between personal stories, hindsight, and transferable principles with timelines, evidence, responsibility, and a testable next step.
-updated: 2026-09-01
+updated: 2026-12-14
 ---
 
 # Narrative and Evidence: Do Not Turn Experience into Fate
@@ -155,7 +155,7 @@ A reliable narrative review usually lets a reader:
 
 If these conditions are not met, do not rush to publish “my method”. Gather more samples, or label the piece clearly as a personal record.
 
-For practice, treat [My Story: Failure, Recovery, and Starting Again](my-story.md) as a personal sample still open to revision, use [Echoes: Do Not Romanticise Avoidance](x-misc.md) to inspect how an old explanation speaks through the present, then return to [Writing: From Draft to Verifiable Revision](../part-1/6-writing.md) and let a real reader's retelling change the narrative.
+For practice, treat [My Story: After Coming Home](my-story.md) as a personal sample still open to revision, use [Echoes: Do Not Romanticise Avoidance](x-misc.md) to inspect how an old explanation speaks through the present, then return to [Writing: From Draft to Verifiable Revision](../part-1/6-writing.md) and let a real reader's retelling change the narrative.
 
 ## Closing: Let the Story Return to Life
 

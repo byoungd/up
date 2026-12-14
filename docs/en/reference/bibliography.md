@@ -1,7 +1,7 @@
 ---
 title: "Bibliography"
 description: The studies, official guidance, and specifications actually cited in Still Here, grouped by subject and mapped to the chapter that uses each source.
-updated: 2026-11-23
+updated: 2026-12-14
 ---
 
 # Bibliography
@@ -54,6 +54,7 @@ This is a selective list of sources the book actually cites. It is not exhaustiv
 
 ## Mental Health and Recovery
 
+- National Institute for Health and Care Excellence (NICE). *Depression in adults: treatment and management (NG222), stopping antidepressant medication*. <https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication> — used in [I Am Still Here: Depression, Anxiety, and Asking for Help](../threads/part-2/depression-anxiety-recovery.md) to check the adult-antidepressant guidance on discussing discontinuation with a prescriber and reducing the dose in stages as appropriate. This UK guidance does not replace local clinical assessment. Accessed 14 December 2026.
 - World Health Organization. *Suicide fact sheet*. <https://www.who.int/news-room/fact-sheets/detail/suicide> — used in [Recovery](../threads/part-2/recovery.md). Used only for the public-health direction on access to means, identification, assessment, management, and follow-up. It does not supply a diagnosis, hotline, or individual treatment plan.
 - World Health Organization. *Mental health at work*. <https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work> — used in [Recovery](../threads/part-2/recovery.md).
 - World Health Organization. *Guidelines on mental health at work*. <https://www.who.int/publications/i/item/9789240053052> — used in [Recovery](../threads/part-2/recovery.md). Used for reasonable accommodation, phased return, and workplace support; concrete arrangements remain with the person, professionals, the employer, and applicable rules.

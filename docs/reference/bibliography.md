@@ -1,7 +1,7 @@
 ---
 title: 参考文献
 description: 《人生进阶指南》实际引用过的研究、官方指南与规范文档，按学习、语言、心理健康、AI 与文学分组，并注明每项用于哪一章。
-updated: 2026-11-23
+updated: 2026-12-14
 ---
 
 # 参考文献
@@ -54,6 +54,7 @@ updated: 2026-11-23
 
 ## 心理健康与恢复
 
+- National Institute for Health and Care Excellence (NICE). *Depression in adults: treatment and management (NG222), stopping antidepressant medication*. <https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication> — 用于[我还在这里：抑郁、焦虑与求助](../threads/part-2/depression-anxiety-recovery.md)。核对成人抗抑郁药停用前与处方者沟通、按个人情况逐步减量的建议；英国指南，不代替当地临床评估。访问日期：2026-12-14。
 - World Health Organization. *Suicide fact sheet*. <https://www.who.int/news-room/fact-sheets/detail/suicide> — 用于[恢复篇](../threads/part-2/recovery.md)。只核对减少致伤手段可及性、识别、评估、管理与随访的公共卫生方向，不提供诊断、热线或个体治疗方案。
 - World Health Organization. *Mental health at work*. <https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work> — 用于[恢复篇](../threads/part-2/recovery.md)。
 - World Health Organization. *Guidelines on mental health at work*. <https://www.who.int/publications/i/item/9789240053052> — 用于[恢复篇](../threads/part-2/recovery.md)。用于核对合理调整、分阶段复工与工作场所支持的方向；具体安排由个人、专业人员、雇主与适用制度共同决定。
