@@ -124,4 +124,4 @@ Find the task you are facing, then follow “definition → evidence → next st
 
 If you keep one sequence: name the problem, save a baseline, use the right tool for one small task, let a real person test it, write the feedback into the next action, and recover before adding pressure.
 
-Related entry points: [Prologue: Do Not Rush to Change Your Life](../threads/part-0/prologue.md) | [90-Day Cycle Map](../templates/90-day-cycle.md)
+Related entry points: [Prologue: A Meal in Late Autumn](../threads/part-0/prologue.md) | [90-Day Cycle Map](../templates/90-day-cycle.md)

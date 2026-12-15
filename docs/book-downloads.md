@@ -1,7 +1,7 @@
 ---
 title: 下载中心｜人生进阶指南
 description: 下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # 下载《人生进阶指南》
@@ -11,29 +11,29 @@ updated: 2026-12-14
 <div class="download-grid" aria-label="出版文件下载">
   <section class="download-card">
     <h2>中文 PDF</h2>
-    <p>444 页 · 约 4.95 MiB · PDF 1.7</p>
+    <p>439 页 · 约 4.93 MiB · PDF 1.7</p>
     <a class="download-action" href="./downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>cee7b9510586ccef3085813cd0994eda52e8fbf237b06efd80294b6d69064cd1</code>
+      <code>ebd8cd03e4fc48b0d3f910f3ce929ba92625aeeb7656475c94103c48553c0116</code>
     </details>
   </section>
   <section class="download-card">
     <h2>English PDF</h2>
-    <p>565 pages · about 4.21 MiB · PDF 1.7</p>
+    <p>560 pages · about 4.20 MiB · PDF 1.7</p>
     <a class="download-action" href="./downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>99f7878da1dd8f67f1fc6e3b0c150a6832b634f02a694b0a70524034345d0f85</code>
+      <code>ce3d4b08ca4dc9ff9e8c2cce307c5fe8e55ed3841ac346897a47d09540dfc0da</code>
     </details>
   </section>
   <section class="download-card">
     <h2>中文 EPUB</h2>
-    <p>88 个章节 · 约 2.67 MiB · EPUB 3.3</p>
+    <p>88 个章节 · 约 2.66 MiB · EPUB 3.3</p>
     <a class="download-action" href="./downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>4bffc6371720d5c11a8e8c01c15a722bdc27b3fb0950daec1bca95ddc2ae0595</code>
+      <code>8327f4fa26490ad8ac3b28b37ce0990af76138472d40ba0ba66672a2357033ba</code>
     </details>
   </section>
   <section class="download-card">
@@ -42,7 +42,7 @@ updated: 2026-12-14
     <a class="download-action" href="./downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>13bb39265725b211cca2e13f75e7d780aa2c45357eba138bc711dd6465524bbf</code>
+      <code>59b5c57f7d6f000fdb1da1280276054fe33a53e5e187dfb72ff963a4d6449f70</code>
     </details>
   </section>
 </div>

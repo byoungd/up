@@ -8,7 +8,7 @@
 
 - [人生进阶指南](README.md)
 - [版权、版本与引用](threads/part-0/copyright.md)
-- [序章：先不要急着改变人生](threads/part-0/prologue.md)
+- [序章：深秋的一顿饭](threads/part-0/prologue.md)
 - [如何读这本书](threads/part-0/reader-guide.md)
 - [这本书适合谁，不适合谁](threads/part-0/for-whom.md)
 - [本书路线图](threads/part-0/roadmap.md)
@@ -82,7 +82,7 @@
 
 ## 后记
 
-- [人生最大的进阶，是找到真正的自己](threads/part-6/afterword.md)
+- [来吃饭](threads/part-6/afterword.md)
 
 ## 术语与参考资料
 

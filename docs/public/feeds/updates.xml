@@ -5,20 +5,62 @@
   <id>https://byoungd.github.io/up/feeds/updates.xml</id>
   <link href="https://byoungd.github.io/up/feeds/updates.xml" rel="self" />
   <link href="https://byoungd.github.io/up/" />
-  <updated>2026-12-14T00:00:00+08:00</updated>
+  <updated>2026-12-15T00:00:00+08:00</updated>
   <entry>
     <title xml:lang="zh-CN">下载中心｜人生进阶指南</title>
     <id>https://byoungd.github.io/up/book-downloads</id>
     <link href="https://byoungd.github.io/up/book-downloads" />
-    <updated>2026-12-14T00:00:00+08:00</updated>
+    <updated>2026-12-15T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Download Center | Life Level-up Guide</title>
     <id>https://byoungd.github.io/up/en/book-downloads</id>
     <link href="https://byoungd.github.io/up/en/book-downloads" />
-    <updated>2026-12-14T00:00:00+08:00</updated>
+    <updated>2026-12-15T00:00:00+08:00</updated>
     <summary xml:lang="en-US">Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Prologue: A Meal in Late Autumn</title>
+    <id>https://byoungd.github.io/up/en/threads/part-0/prologue</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-0/prologue" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">The story begins with a company in decline, a body sounding its alarms, and a return home. From there, it looks back to a friend&apos;s question about English in 2017 and how that question grew into a search through learning, failure, and beginning again.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Learning Anything with AI: From Real Problems to Verifiable Delivery</title>
+    <id>https://byoungd.github.io/up/en/threads/part-3/1-ai-learning</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-3/1-ai-learning" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">Based on Han Xiankai&apos;s product failure, recovery, and return to AI practice, this chapter builds a practical loop of problems, baselines, practice, delivery, verification, and review.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="en-US">Afterword: Come Eat</title>
+    <id>https://byoungd.github.io/up/en/threads/part-6/afterword</id>
+    <link href="https://byoungd.github.io/up/en/threads/part-6/afterword" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="en-US">A return to the 2017 question about English, the responsibility left by failure, and the limits of personal experience, ending with the daily message my mother sent me.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">序章：深秋的一顿饭</title>
+    <id>https://byoungd.github.io/up/threads/part-0/prologue</id>
+    <link href="https://byoungd.github.io/up/threads/part-0/prologue" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">从公司失速、身体报警与回到老家写起，再回望一位朋友在 2017 年提出的英语问题，以及它怎样变成一段关于学习、失败和重新生活的追问。</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">使用 AI 学习一切：从真实问题到可验证交付</title>
+    <id>https://byoungd.github.io/up/threads/part-3/1-ai-learning</id>
+    <link href="https://byoungd.github.io/up/threads/part-3/1-ai-learning" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">以韩先凯的产品失败、恢复与重新进入 AI 实践为背景，建立面向普通学习者的问题、基线、练习、交付、验证和复盘闭环。</summary>
+  </entry>
+  <entry>
+    <title xml:lang="zh-CN">后记：来吃饭</title>
+    <id>https://byoungd.github.io/up/threads/part-6/afterword</id>
+    <link href="https://byoungd.github.io/up/threads/part-6/afterword" />
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <summary xml:lang="zh-CN">回到 2017 年关于英语的提问，重新看待失败留下的责任与个人经验的边界，最后停在母亲每天发来的那句话上。</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Author Projects and Real-world Practice</title>
@@ -154,25 +196,11 @@
     <summary xml:lang="en-US">An honest account of who Still Here is written for, who it may not suit, and two short letters to younger readers and to anyone in a difficult season.</summary>
   </entry>
   <entry>
-    <title xml:lang="en-US">Prologue: Do Not Rush to Change Your Life</title>
-    <id>https://byoungd.github.io/up/en/threads/part-0/prologue</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-0/prologue" />
-    <updated>2026-12-13T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Begin with a real fall. After a company fails, a body breaks, and relationships strain, one ordinary person learns to catch himself first, then begin learning again through English, AI, real work, and time.</summary>
-  </entry>
-  <entry>
     <title xml:lang="zh-CN">这本书适合谁，不适合谁</title>
     <id>https://byoungd.github.io/up/threads/part-0/for-whom</id>
     <link href="https://byoungd.github.io/up/threads/part-0/for-whom" />
     <updated>2026-12-13T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">诚实地说明《人生进阶指南》面向的读者、不面向的读者，以及两封写给年轻人和正在低谷中的人的信，帮助读者决定是否继续。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">序章：先不要急着改变人生</title>
-    <id>https://byoungd.github.io/up/threads/part-0/prologue</id>
-    <link href="https://byoungd.github.io/up/threads/part-0/prologue" />
-    <updated>2026-12-13T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">从一次真实的坠落写起：公司倒闭、身体失控、关系受损之后，一个普通人怎样先把自己接住，再重新学习英语、使用 AI、做出作品，并让改变接受时间的检验。</summary>
   </entry>
   <entry>
     <title xml:lang="en-US">Reading Map: Enter by Problem</title>
@@ -217,20 +245,6 @@
     <summary xml:lang="en-US">After catching yourself, begin again from English as one concrete training ground: build a real baseline, and let input pass through recall, expression, and feedback until it works in a new situation.</summary>
   </entry>
   <entry>
-    <title xml:lang="en-US">Decision-Making: Choosing Under Uncertainty</title>
-    <id>https://byoungd.github.io/up/en/threads/part-2/decision</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-2/decision" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Use facts, values, decision authority, costs, reversibility, and stop gates to think through career, money, relationships, health, and AI-era decisions.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="en-US">AI Trends and a Learning Roadmap: Turn Change into Ability</title>
-    <id>https://byoungd.github.io/up/en/threads/part-3/6-ai-trends-and-learning-roadmap</id>
-    <link href="https://byoungd.github.io/up/en/threads/part-3/6-ai-trends-and-learning-roadmap" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="en-US">Use primary signals, reproducible experiments, and independent transfer to decide which AI capabilities are worth learning, covering agents, multimodal inputs, context, local models, evaluation, and provenance.</summary>
-  </entry>
-  <entry>
     <title xml:lang="zh-CN">阅读地图：按问题进入</title>
     <id>https://byoungd.github.io/up/reference/reading-map</id>
     <link href="https://byoungd.github.io/up/reference/reading-map" />
@@ -271,19 +285,5 @@
     <link href="https://byoungd.github.io/up/threads/part-1/open-input" />
     <updated>2026-11-23T00:00:00+08:00</updated>
     <summary xml:lang="zh-CN">把自己接住之后，从英语这个具体的训练场重新开始：建立真实基线，让输入经过回忆、表达与反馈，成为能在新场景中使用的能力。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">选择篇：在不确定中做决定</title>
-    <id>https://byoungd.github.io/up/threads/part-2/decision</id>
-    <link href="https://byoungd.github.io/up/threads/part-2/decision" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">用事实、价值、决定权、代价、可逆性和停止门槛整理职业、金钱、关系、健康与 AI 时代的个人选择。</summary>
-  </entry>
-  <entry>
-    <title xml:lang="zh-CN">AI 趋势与学习路线：把变化变成能力</title>
-    <id>https://byoungd.github.io/up/threads/part-3/6-ai-trends-and-learning-roadmap</id>
-    <link href="https://byoungd.github.io/up/threads/part-3/6-ai-trends-and-learning-roadmap" />
-    <updated>2026-11-23T00:00:00+08:00</updated>
-    <summary xml:lang="zh-CN">用一手信号、可复现实验和独立迁移判断 AI 的新能力是否值得学习，覆盖智能体、多模态、上下文、本地模型、评测与来源追踪。</summary>
   </entry>
 </feed>

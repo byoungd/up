@@ -12,7 +12,7 @@ This map answers one concrete question: **what do I most need to see clearly, co
 
 ### I only want to begin again
 
-Read the [Prologue: Do Not Rush to Change Your Life](../threads/part-0/prologue.md), then open [Learning State](../templates/learning-state.md). If you have five minutes, write only the real problem, the clues you already have, one minimum action, and the boundary you must keep. You do not need a three-year plan first.
+Read the [Prologue: A Meal in Late Autumn](../threads/part-0/prologue.md), then open [Learning State](../templates/learning-state.md). If you have five minutes, write only the real problem, the clues you already have, one minimum action, and the boundary you must keep. You do not need a three-year plan first.
 
 ### I want to improve one concrete English skill
 

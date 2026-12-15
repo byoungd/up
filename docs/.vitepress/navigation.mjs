@@ -15,7 +15,7 @@ export const zhNavigation = [
     items: [
       page("人生进阶指南", "/", "README.md"),
       page("版权、版本与引用", "/threads/part-0/copyright"),
-      page("序章：先不要急着改变人生", "/threads/part-0/prologue"),
+      page("序章：深秋的一顿饭", "/threads/part-0/prologue"),
       page("如何读这本书", "/threads/part-0/reader-guide"),
       page("这本书适合谁，不适合谁", "/threads/part-0/for-whom"),
       page("本书路线图", "/threads/part-0/roadmap"),
@@ -112,7 +112,7 @@ export const zhNavigation = [
     text: "后记",
     publication: "body",
     items: [
-      page("人生最大的进阶，是找到真正的自己", "/threads/part-6/afterword"),
+      page("来吃饭", "/threads/part-6/afterword"),
     ],
   },
   {
@@ -215,7 +215,7 @@ export const enNavigation = [
     items: [
       page("Still Here", "/en/", "en/README.md"),
       page("Copyright, Edition, and Citation", "/en/threads/part-0/copyright"),
-      page("Prologue: Do Not Rush to Change Your Life", "/en/threads/part-0/prologue"),
+      page("Prologue: A Meal in Late Autumn", "/en/threads/part-0/prologue"),
       page("How to Read This Book", "/en/threads/part-0/reader-guide"),
       page("Who This Book Is For — and Not For", "/en/threads/part-0/for-whom"),
       page("Book Roadmap", "/en/threads/part-0/roadmap"),
@@ -312,7 +312,7 @@ export const enNavigation = [
     text: "Afterword",
     publication: "body",
     items: [
-      page("The Greatest Progress Is Finding Your True Self", "/en/threads/part-6/afterword"),
+      page("Come Eat", "/en/threads/part-6/afterword"),
     ],
   },
   {

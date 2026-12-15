@@ -124,4 +124,4 @@ updated: 2026-09-07
 
 如果只能留下一个顺序：先把问题说清楚，再保存基线；用合适的工具做一次小任务，交给真实的人检验；把反馈写回下一步，力量不足时先恢复，不用羞耻替代计划。
 
-相关入口：[序章：先不要急着改变人生](../threads/part-0/prologue.md) ｜ [九十日行动总表](../templates/90-day-cycle.md)
+相关入口：[序章：深秋的一顿饭](../threads/part-0/prologue.md) ｜ [九十日行动总表](../templates/90-day-cycle.md)

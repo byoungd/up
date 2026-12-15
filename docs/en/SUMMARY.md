@@ -8,7 +8,7 @@
 
 - [Still Here](README.md)
 - [Copyright, Edition, and Citation](threads/part-0/copyright.md)
-- [Prologue: Do Not Rush to Change Your Life](threads/part-0/prologue.md)
+- [Prologue: A Meal in Late Autumn](threads/part-0/prologue.md)
 - [How to Read This Book](threads/part-0/reader-guide.md)
 - [Who This Book Is For — and Not For](threads/part-0/for-whom.md)
 - [Book Roadmap](threads/part-0/roadmap.md)
@@ -82,7 +82,7 @@
 
 ## Afterword
 
-- [The Greatest Progress Is Finding Your True Self](threads/part-6/afterword.md)
+- [Come Eat](threads/part-6/afterword.md)
 
 ## Terms and References
 
